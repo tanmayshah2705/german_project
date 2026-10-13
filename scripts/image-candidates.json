@@ -1,0 +1,988 @@
+[
+  {
+    "country": "germany",
+    "category": "food",
+    "query": "German bread bakery",
+    "candidates": [
+      {
+        "title": "File:Factory Automation Robotics Palettizing Bread.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Factory_Automation_Robotics_Palettizing_Bread.jpg/1280px-Factory_Automation_Robotics_Palettizing_Bread.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AFactory%20Automation%20Robotics%20Palettizing%20Bread.jpg",
+        "mime": "image/jpeg",
+        "artist": "KUKA Roboter GmbH, Bachmann",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:Selection of bread in German bakery.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Selection_of_bread_in_German_bakery.jpg/1280px-Selection_of_bread_in_German_bakery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ASelection%20of%20bread%20in%20German%20bakery.jpg",
+        "mime": "image/jpeg",
+        "artist": "Maksym Kozlenko",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:Okayama German Forest Kronenberg- Bread workshop01.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Okayama_German_Forest_Kronenberg-_Bread_workshop01.jpg/1280px-Okayama_German_Forest_Kronenberg-_Bread_workshop01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AOkayama%20German%20Forest%20Kronenberg-%20Bread%20workshop01.jpg",
+        "mime": "image/jpeg",
+        "artist": "melvil",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Brown bread made with dinkel wheat and millet 02.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Brown_bread_made_with_dinkel_wheat_and_millet_02.jpg/1280px-Brown_bread_made_with_dinkel_wheat_and_millet_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABrown%20bread%20made%20with%20dinkel%20wheat%20and%20millet%2002.jpg",
+        "mime": "image/jpeg",
+        "artist": "Kritzolina",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Brown bread made with dinkel wheat and millet 04.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Brown_bread_made_with_dinkel_wheat_and_millet_04.jpg/1280px-Brown_bread_made_with_dinkel_wheat_and_millet_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABrown%20bread%20made%20with%20dinkel%20wheat%20and%20millet%2004.jpg",
+        "mime": "image/jpeg",
+        "artist": "Kritzolina",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "country": "germany",
+    "category": "everyday",
+    "query": "German supermarket Einkaufswagen",
+    "candidates": [
+      {
+        "title": "File:Innsbrucker Platz Lidl-Einkaufswagen.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Innsbrucker_Platz_Lidl-Einkaufswagen.jpg/1280px-Innsbrucker_Platz_Lidl-Einkaufswagen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AInnsbrucker%20Platz%20Lidl-Einkaufswagen.jpg",
+        "mime": "image/jpeg",
+        "artist": "RKG1H",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:Lidl Einkaufswagen.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Lidl_Einkaufswagen.jpg/1280px-Lidl_Einkaufswagen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ALidl%20Einkaufswagen.jpg",
+        "mime": "image/jpeg",
+        "artist": "Oxfordian Kissuth",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:Shopping carts of Aldi-Süd in Germany.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Shopping_carts_of_Aldi-S%C3%BCd_in_Germany.jpg/1280px-Shopping_carts_of_Aldi-S%C3%BCd_in_Germany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AShopping%20carts%20of%20Aldi-S%C3%BCd%20in%20Germany.jpg",
+        "mime": "image/jpeg",
+        "artist": "Salino01",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:EKW im Supermarkt.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1e/EKW_im_Supermarkt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AEKW%20im%20Supermarkt.jpg",
+        "mime": "image/jpeg",
+        "artist": "Elias824",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Covid-19, Supermarkt, Bodenmarken, 1.jpeg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Covid-19%2C_Supermarkt%2C_Bodenmarken%2C_1.jpeg/1280px-Covid-19%2C_Supermarkt%2C_Bodenmarken%2C_1.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ACovid-19%2C%20Supermarkt%2C%20Bodenmarken%2C%201.jpeg",
+        "mime": "image/jpeg",
+        "artist": "Renardo la vulpo",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "country": "india",
+    "category": "food",
+    "query": "Indian thali meal",
+    "candidates": [
+      {
+        "title": "File:'0' A thali, meal served in India.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e7/%270%27_A_thali%2C_meal_served_in_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3A'0'%20A%20thali%2C%20meal%20served%20in%20India.jpg",
+        "mime": "image/jpeg",
+        "artist": "J",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "title": "File:'9' A Thali, meal served in India.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%279%27_A_Thali%2C_meal_served_in_India.jpg/1280px-%279%27_A_Thali%2C_meal_served_in_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3A'9'%20A%20Thali%2C%20meal%20served%20in%20India.jpg",
+        "mime": "image/jpeg",
+        "artist": "Johan Bichel Lindegaard",
+        "license": "CC BY 2.0"
+      },
+      {
+        "title": "File:'8' A Thali, a traditional style of serving meal in India.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/%278%27_A_Thali%2C_a_traditional_style_of_serving_meal_in_India.jpg/1280px-%278%27_A_Thali%2C_a_traditional_style_of_serving_meal_in_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3A'8'%20A%20Thali%2C%20a%20traditional%20style%20of%20serving%20meal%20in%20India.jpg",
+        "mime": "image/jpeg",
+        "artist": "Seba Della y Sole Bossio",
+        "license": "CC BY 2.0"
+      },
+      {
+        "title": "File:Yes Thali - A traditional meal serving style in India.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/75/Yes_Thali_-_A_traditional_meal_serving_style_in_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AYes%20Thali%20-%20A%20traditional%20meal%20serving%20style%20in%20India.jpg",
+        "mime": "image/jpeg",
+        "artist": "J",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "title": "File:South Indian thali-Saravana bhawan-New Delhi-6.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/South_Indian_thali-Saravana_bhawan-New_Delhi-6.jpg/1280px-South_Indian_thali-Saravana_bhawan-New_Delhi-6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ASouth%20Indian%20thali-Saravana%20bhawan-New%20Delhi-6.jpg",
+        "mime": "image/jpeg",
+        "artist": "Siva301in",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "country": "india",
+    "category": "festivals",
+    "query": "Diwali celebration lamps",
+    "candidates": [
+      {
+        "title": "File:Lamps on rangoli during Diwali festival 2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Lamps_on_rangoli_during_Diwali_festival_2.jpg/1280px-Lamps_on_rangoli_during_Diwali_festival_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ALamps%20on%20rangoli%20during%20Diwali%20festival%202.jpg",
+        "mime": "image/jpeg",
+        "artist": "Abhijit S. Rehpade",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Lamps on rangoli during Diwali festival.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Lamps_on_rangoli_during_Diwali_festival.jpg/1280px-Lamps_on_rangoli_during_Diwali_festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ALamps%20on%20rangoli%20during%20Diwali%20festival.jpg",
+        "mime": "image/jpeg",
+        "artist": "Abhijit S. Rehpade",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Lamps on rangoli during Diwali festival 1.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Lamps_on_rangoli_during_Diwali_festival_1.jpg/1280px-Lamps_on_rangoli_during_Diwali_festival_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ALamps%20on%20rangoli%20during%20Diwali%20festival%201.jpg",
+        "mime": "image/jpeg",
+        "artist": "Abhijit S. Rehpade",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Lamps on rangoli during Diwali festival 3.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Lamps_on_rangoli_during_Diwali_festival_3.jpg/1280px-Lamps_on_rangoli_during_Diwali_festival_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ALamps%20on%20rangoli%20during%20Diwali%20festival%203.jpg",
+        "mime": "image/jpeg",
+        "artist": "Abhijit S. Rehpade",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Lamps on rangoli during Diwali festival 4.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Lamps_on_rangoli_during_Diwali_festival_4.jpg/1280px-Lamps_on_rangoli_during_Diwali_festival_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ALamps%20on%20rangoli%20during%20Diwali%20festival%204.jpg",
+        "mime": "image/jpeg",
+        "artist": "Abhijit S. Rehpade",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "country": "india",
+    "category": "education",
+    "query": "government school India students classroom",
+    "candidates": [
+      {
+        "title": "File:Tamil Nadu school kids.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Tamil_Nadu_school_kids.jpg/1280px-Tamil_Nadu_school_kids.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ATamil%20Nadu%20school%20kids.jpg",
+        "mime": "image/jpeg",
+        "artist": "McKay Savage from London, UK",
+        "license": "CC BY 2.0"
+      },
+      {
+        "title": "File:M. Venkaiah Naidu with the Students at an event to launch 100 Digital Classrooms in 75 Rural Government Schools in Gwalior district under ‘Mera School Digital School’ programme by Muskaan Foundation, in Gwalior.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/M._Venkaiah_Naidu_with_the_Students_at_an_event_to_launch_100_Digital_Classrooms_in_75_Rural_Government_Schools_in_Gwalior_district_under_%E2%80%98Mera_School_Digital_School%E2%80%99_programme_by_Muskaan_Foundation%2C_in_Gwalior.JPG/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AM.%20Venkaiah%20Naidu%20with%20the%20Students%20at%20an%20event%20to%20launch%20100%20Digital%20Classrooms%20in%2075%20Rural%20Government%20Schools%20in%20Gwalior%20district%20under%20%E2%80%98Mera%20School%20Digital%20School%E2%80%99%20programme%20by%20Muskaan%20Foundation%2C%20in%20Gwalior.JPG",
+        "mime": "image/jpeg",
+        "artist": "Vice President's Secretariat",
+        "license": "GODL-India"
+      },
+      {
+        "title": "File:First Lady Melania Trump in India (49593593536).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/First_Lady_Melania_Trump_in_India_%2849593593536%29.jpg/1280px-First_Lady_Melania_Trump_in_India_%2849593593536%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AFirst%20Lady%20Melania%20Trump%20in%20India%20(49593593536).jpg",
+        "mime": "image/jpeg",
+        "artist": "The White House from Washington, DC",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:First Lady Melania Trump in India (49593092673).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/First_Lady_Melania_Trump_in_India_%2849593092673%29.jpg/1280px-First_Lady_Melania_Trump_in_India_%2849593092673%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AFirst%20Lady%20Melania%20Trump%20in%20India%20(49593092673).jpg",
+        "mime": "image/jpeg",
+        "artist": "The White House from Washington, DC",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:First Lady Melania Trump in India (49593593236).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/First_Lady_Melania_Trump_in_India_%2849593593236%29.jpg/1280px-First_Lady_Melania_Trump_in_India_%2849593593236%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AFirst%20Lady%20Melania%20Trump%20in%20India%20(49593593236).jpg",
+        "mime": "image/jpeg",
+        "artist": "The White House from Washington, DC",
+        "license": "Public domain"
+      }
+    ]
+  },
+  {
+    "country": "india",
+    "category": "everyday",
+    "query": "Chandni Chowk street market Delhi",
+    "candidates": [
+      {
+        "title": "File:Dry fruits being sold at Khari Baoli market in Old Delhi.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Dry_fruits_being_sold_at_Khari_Baoli_market_in_Old_Delhi.jpg/1280px-Dry_fruits_being_sold_at_Khari_Baoli_market_in_Old_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADry%20fruits%20being%20sold%20at%20Khari%20Baoli%20market%20in%20Old%20Delhi.jpg",
+        "mime": "image/jpeg",
+        "artist": "Christian Haugen from Trondheim, Norway",
+        "license": "CC BY 2.0"
+      },
+      {
+        "title": "File:Chandni Chowk, 2008 (02).JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Chandni_Chowk%2C_2008_%2802%29.JPG/1280px-Chandni_Chowk%2C_2008_%2802%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AChandni%20Chowk%2C%202008%20(02).JPG",
+        "mime": "image/jpeg",
+        "artist": "Bahnfrend",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:Khari baoli.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Khari_baoli.jpg/1280px-Khari_baoli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKhari%20baoli.jpg",
+        "mime": "image/jpeg",
+        "artist": "Madrishh",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Delhi. Chandee Chawk LCCN2017657607.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Delhi._Chandee_Chawk_LCCN2017657607.jpg/1280px-Delhi._Chandee_Chawk_LCCN2017657607.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADelhi.%20Chandee%20Chawk%20LCCN2017657607.jpg",
+        "mime": "image/jpeg",
+        "artist": "Photoglob Co., publisher",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:Juicy fruit at a stand on Silver Street, Delhi, India.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Juicy_fruit_at_a_stand_on_Silver_Street%2C_Delhi%2C_India.jpg/1280px-Juicy_fruit_at_a_stand_on_Silver_Street%2C_Delhi%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AJuicy%20fruit%20at%20a%20stand%20on%20Silver%20Street%2C%20Delhi%2C%20India.jpg",
+        "mime": "image/jpeg",
+        "artist": "Boston Public Library",
+        "license": "CC BY 2.0"
+      }
+    ]
+  },
+  {
+    "country": "germany",
+    "category": "education",
+    "query": "cat:Category:Classrooms in Germany",
+    "candidates": [
+      {
+        "title": "File:Dog in german classroom.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Dog_in_german_classroom.JPG/1280px-Dog_in_german_classroom.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADog%20in%20german%20classroom.JPG",
+        "mime": "image/jpeg",
+        "artist": "",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:CvO 6.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/69/CvO_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3ACvO%206.jpg",
+        "mime": "image/jpeg",
+        "artist": "No machine-readable author provided. Micha2564 assumed (based on copyright claims).",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:CvO 8.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/df/CvO_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3ACvO%208.jpg",
+        "mime": "image/jpeg",
+        "artist": "No machine-readable author provided. Micha2564 assumed (based on copyright claims).",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:Berlin SlgKiJu Klassenzimmer.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Berlin_SlgKiJu_Klassenzimmer.jpg/1280px-Berlin_SlgKiJu_Klassenzimmer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABerlin%20SlgKiJu%20Klassenzimmer.jpg",
+        "mime": "image/jpeg",
+        "artist": "Photo: Andreas Praefcke",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:Bundesarchiv Bild 183-D0421-0009-004, Sachsendorf, Blick in die Oberschule.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Bundesarchiv_Bild_183-D0421-0009-004%2C_Sachsendorf%2C_Blick_in_die_Oberschule.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv%20Bild%20183-D0421-0009-004%2C%20Sachsendorf%2C%20Blick%20in%20die%20Oberschule.jpg",
+        "mime": "image/jpeg",
+        "artist": "Krueger",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "title": "File:Bundesarchiv Bild 183-S76607, Schulkinder im Umsiedlerdorf Gottin.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Bundesarchiv_Bild_183-S76607%2C_Schulkinder_im_Umsiedlerdorf_Gottin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv%20Bild%20183-S76607%2C%20Schulkinder%20im%20Umsiedlerdorf%20Gottin.jpg",
+        "mime": "image/jpeg",
+        "artist": "Walter Heilig",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "title": "File:Bundesarchiv Bild 183-S77144, Schwerin, bei Naturkunde-Unterricht.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/29/Bundesarchiv_Bild_183-S77144%2C_Schwerin%2C_bei_Naturkunde-Unterricht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv%20Bild%20183-S77144%2C%20Schwerin%2C%20bei%20Naturkunde-Unterricht.jpg",
+        "mime": "image/jpeg",
+        "artist": "Heilig",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "title": "File:Bundesarchiv Bild 194-1358-29A, Konfirmandenunterricht.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/81/Bundesarchiv_Bild_194-1358-29A%2C_Konfirmandenunterricht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv%20Bild%20194-1358-29A%2C%20Konfirmandenunterricht.jpg",
+        "mime": "image/jpeg",
+        "artist": "Lachmann, Hans",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "title": "File:Bundesarchiv B 145 Bild-F079042-0028, Duisburg, Gymnasium.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bundesarchiv_B_145_Bild-F079042-0028%2C_Duisburg%2C_Gymnasium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv%20B%20145%20Bild-F079042-0028%2C%20Duisburg%2C%20Gymnasium.jpg",
+        "mime": "image/jpeg",
+        "artist": "Unknown authorUnknown author",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "title": "File:Bundesarchiv B 145 Bild-F079045-0021, Bonn, Gymnasium.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Bundesarchiv_B_145_Bild-F079045-0021%2C_Bonn%2C_Gymnasium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv%20B%20145%20Bild-F079045-0021%2C%20Bonn%2C%20Gymnasium.jpg",
+        "mime": "image/jpeg",
+        "artist": "Unknown authorUnknown author",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "title": "File:Bundesarchiv B 145 Bild-F079045-0024, Bonn, Gymnasium.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bundesarchiv_B_145_Bild-F079045-0024%2C_Bonn%2C_Gymnasium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv%20B%20145%20Bild-F079045-0024%2C%20Bonn%2C%20Gymnasium.jpg",
+        "mime": "image/jpeg",
+        "artist": "Unknown authorUnknown author",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "title": "File:Bundesarchiv B 145 Bild-F079077-0022, Bonn, Gymnasium.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Bundesarchiv_B_145_Bild-F079077-0022%2C_Bonn%2C_Gymnasium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv%20B%20145%20Bild-F079077-0022%2C%20Bonn%2C%20Gymnasium.jpg",
+        "mime": "image/jpeg",
+        "artist": "Unknown authorUnknown author",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "title": "File:Fotothek df n-22 0000264 Elektrokabinett.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Fotothek_df_n-22_0000264_Elektrokabinett.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AFotothek%20df%20n-22%200000264%20Elektrokabinett.jpg",
+        "mime": "image/jpeg",
+        "artist": "Eugen Nosko",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "title": "File:Unterricht.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Unterricht.jpg/1280px-Unterricht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AUnterricht.jpg",
+        "mime": "image/jpeg",
+        "artist": "Metropolitan School",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "country": "germany",
+    "category": "etiquette",
+    "query": "cat:Category:Handshakes",
+    "candidates": [
+      {
+        "title": "File:Capt Rountree and local Kandahar student (4245348784).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Capt_Rountree_and_local_Kandahar_student_%284245348784%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3ACapt%20Rountree%20and%20local%20Kandahar%20student%20(4245348784).jpg",
+        "mime": "image/jpeg",
+        "artist": "NATO Training Mission-Afghanistan",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "title": "File:Carole Presern Desmond Tutu.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Carole_Presern_Desmond_Tutu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3ACarole%20Presern%20Desmond%20Tutu.jpg",
+        "mime": "image/jpeg",
+        "artist": "PMNCH",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:120927-D-TT977-181 (8031096145).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/120927-D-TT977-181_%288031096145%29.jpg/1280px-120927-D-TT977-181_%288031096145%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3A120927-D-TT977-181%20(8031096145).jpg",
+        "mime": "image/jpeg",
+        "artist": "Chad J. McNeeley",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:A woman greets me in Kitgum.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f8/A_woman_greets_me_in_Kitgum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AA%20woman%20greets%20me%20in%20Kitgum.jpg",
+        "mime": "image/jpeg",
+        "artist": "Krys g",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Brand-taghdir7.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Brand-taghdir7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABrand-taghdir7.jpg",
+        "mime": "image/jpeg",
+        "artist": "K goodarzi",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Business agreement handshake at coffee shop.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Business_agreement_handshake_at_coffee_shop.jpg/1280px-Business_agreement_handshake_at_coffee_shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABusiness%20agreement%20handshake%20at%20coffee%20shop.jpg",
+        "mime": "image/jpeg",
+        "artist": "rawpixel.com",
+        "license": "CC0"
+      },
+      {
+        "title": "File:Burmese Water Festival (3770156420).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Burmese_Water_Festival_%283770156420%29.jpg/1280px-Burmese_Water_Festival_%283770156420%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABurmese%20Water%20Festival%20(3770156420).jpg",
+        "mime": "image/jpeg",
+        "artist": "cyvanceforda",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "title": "File:Bilateral Meeting Kyrgyzstan (01118627) (49156946023).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Bilateral_Meeting_Kyrgyzstan_%2801118627%29_%2849156946023%29.jpg/1280px-Bilateral_Meeting_Kyrgyzstan_%2801118627%29_%2849156946023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABilateral%20Meeting%20Kyrgyzstan%20(01118627)%20(49156946023).jpg",
+        "mime": "image/jpeg",
+        "artist": "IAEA Imagebank",
+        "license": "CC BY 2.0"
+      },
+      {
+        "title": "File:Assistance to Niger state farmer 19.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/43/Assistance_to_Niger_state_farmer_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AAssistance%20to%20Niger%20state%20farmer%2019.jpg",
+        "mime": "image/jpeg",
+        "artist": "Abdulazeez Taufeeq",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Bicycle performance in Macau.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Bicycle_performance_in_Macau.jpg/1280px-Bicycle_performance_in_Macau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABicycle%20performance%20in%20Macau.jpg",
+        "mime": "image/jpeg",
+        "artist": "Pauloleong2002",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Ambassador Shefali Razdan Duggal visited Curaçao and Aruba-15.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ambassador_Shefali_Razdan_Duggal_visited_Cura%C3%A7ao_and_Aruba-15.jpg/1280px-Ambassador_Shefali_Razdan_Duggal_visited_Cura%C3%A7ao_and_Aruba-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AAmbassador%20Shefali%20Razdan%20Duggal%20visited%20Cura%C3%A7ao%20and%20Aruba-15.jpg",
+        "mime": "image/jpeg",
+        "artist": "U.S. Embassy The Hague",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:2023 in international relations of Austria - 54.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/2023_in_international_relations_of_Austria_-_54.jpg/1280px-2023_in_international_relations_of_Austria_-_54.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3A2023%20in%20international%20relations%20of%20Austria%20-%2054.jpg",
+        "mime": "image/jpeg",
+        "artist": "Österreichisches Außenministerium",
+        "license": "CC BY 2.0"
+      },
+      {
+        "title": "File:2024.gada 22.februāris - Fotoizstādes \"Ukraina. Kara hronika\" atklāšana (53544999488).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2024.gada_22.febru%C4%81ris_-_Fotoizst%C4%81des_%22Ukraina._Kara_hronika%22_atkl%C4%81%C5%A1ana_%2853544999488%29.jpg/1280px-2024.gada_22.febru%C4%81ris_-_Fotoizst%C4%81des_%22Ukraina._Kara_hronika%22_atkl%C4%81%C5%A1ana_%2853544999488%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3A2024.gada%2022.febru%C4%81ris%20-%20Fotoizst%C4%81des%20%22Ukraina.%20Kara%20hronika%22%20atkl%C4%81%C5%A1ana%20(53544999488).jpg",
+        "mime": "image/jpeg",
+        "artist": "Saeima",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "title": "File:2024.gada 22.februāris - Fotoizstādes \"Ukraina. Kara hronika\" atklāšana (53545141769).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/2024.gada_22.febru%C4%81ris_-_Fotoizst%C4%81des_%22Ukraina._Kara_hronika%22_atkl%C4%81%C5%A1ana_%2853545141769%29.jpg/1280px-2024.gada_22.febru%C4%81ris_-_Fotoizst%C4%81des_%22Ukraina._Kara_hronika%22_atkl%C4%81%C5%A1ana_%2853545141769%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3A2024.gada%2022.febru%C4%81ris%20-%20Fotoizst%C4%81des%20%22Ukraina.%20Kara%20hronika%22%20atkl%C4%81%C5%A1ana%20(53545141769).jpg",
+        "mime": "image/jpeg",
+        "artist": "Saeima",
+        "license": "CC BY-SA 2.0"
+      }
+    ]
+  },
+  {
+    "country": "india",
+    "category": "work",
+    "query": "cat:Category:Offices in India",
+    "candidates": [
+      {
+        "title": "File:Office decked up for diwali.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Office_decked_up_for_diwali.jpg/1280px-Office_decked_up_for_diwali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AOffice%20decked%20up%20for%20diwali.jpg",
+        "mime": "image/jpeg",
+        "artist": "Rakesh Krishna Kumar",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "title": "File:Kunpan Cultural School DSC03473 2011-03-25 09-15.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Kunpan_Cultural_School_DSC03473_2011-03-25_09-15.jpg/1280px-Kunpan_Cultural_School_DSC03473_2011-03-25_09-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKunpan%20Cultural%20School%20DSC03473%202011-03-25%2009-15.jpg",
+        "mime": "image/jpeg",
+        "artist": "Roland zh on behalf of en:ES Tibet",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:Mahesh Ramachandran in Office.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Mahesh_Ramachandran_in_Office.jpg/1280px-Mahesh_Ramachandran_in_Office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMahesh%20Ramachandran%20in%20Office.jpg",
+        "mime": "image/jpeg",
+        "artist": "Trmahesh",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:Mtandt's Chennai, India facility.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Mtandt%27s_Chennai%2C_India_facility.JPG/1280px-Mtandt%27s_Chennai%2C_India_facility.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMtandt's%20Chennai%2C%20India%20facility.JPG",
+        "mime": "image/jpeg",
+        "artist": "Mtandt",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Inner view of Jaipur office headquarter.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/00/Inner_view_of_Jaipur_office_headquarter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AInner%20view%20of%20Jaipur%20office%20headquarter.jpg",
+        "mime": "image/jpeg",
+        "artist": "Ashishsharma.noto",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:NOTO Solutions' office corner.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4b/NOTO_Solutions%27_office_corner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3ANOTO%20Solutions'%20office%20corner.jpg",
+        "mime": "image/jpeg",
+        "artist": "Ashishsharma.noto",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:IMAG4767.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c0/IMAG4767.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AIMAG4767.jpg",
+        "mime": "image/jpeg",
+        "artist": "Ayushrai2",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:L-hyd.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/87/L-hyd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AL-hyd.jpg",
+        "mime": "image/jpeg",
+        "artist": "Sateeshkdyomo",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Pbc clock dated 9-5-17.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Pbc_clock_dated_9-5-17.jpg/1280px-Pbc_clock_dated_9-5-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3APbc%20clock%20dated%209-5-17.jpg",
+        "mime": "image/jpeg",
+        "artist": "Wayanadan",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:Office Space for Rent in Mohali.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Office_Space_for_Rent_in_Mohali.jpg/1280px-Office_Space_for_Rent_in_Mohali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AOffice%20Space%20for%20Rent%20in%20Mohali.jpg",
+        "mime": "image/jpeg",
+        "artist": "Theofficexperts",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Kulei GP Office-2.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Kulei_GP_Office-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKulei%20GP%20Office-2.jpg",
+        "mime": "image/jpeg",
+        "artist": "Sudhirsamal1983",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Kulei GP Office-1.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Kulei_GP_Office-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKulei%20GP%20Office-1.jpg",
+        "mime": "image/jpeg",
+        "artist": "Sudhirsamal1983",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:MBITS Lab.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/MBITS_Lab.jpg/1280px-MBITS_Lab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMBITS%20Lab.jpg",
+        "mime": "image/jpeg",
+        "artist": "Nidhishmj",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Buildyounique office.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Buildyounique_office.jpg/1280px-Buildyounique_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABuildyounique%20office.jpg",
+        "mime": "image/jpeg",
+        "artist": "02buildman",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "country": "india",
+    "category": "etiquette",
+    "query": "cat:Category:Namaste",
+    "candidates": [
+      {
+        "title": "File:Boy begging in Agra.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/54/Boy_begging_in_Agra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABoy%20begging%20in%20Agra.jpg",
+        "mime": "image/jpeg",
+        "artist": "Gregor Younger",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "title": "File:Begging in Trichy.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Begging_in_Trichy.jpg/1280px-Begging_in_Trichy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABegging%20in%20Trichy.jpg",
+        "mime": "image/jpeg",
+        "artist": "Giridhar Appaji Nag Y",
+        "license": "CC BY 2.0"
+      },
+      {
+        "title": "File:Al Gore - Nobel Namasté.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Al_Gore_-_Nobel_Namast%C3%A9.jpg/1280px-Al_Gore_-_Nobel_Namast%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AAl%20Gore%20-%20Nobel%20Namast%C3%A9.jpg",
+        "mime": "image/jpeg",
+        "artist": "Steve Jurvetson from Menlo Park, USA",
+        "license": "CC BY 2.0"
+      },
+      {
+        "title": "File:Allah Bukhsh Karim Bukhsh Brohi.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Allah_Bukhsh_Karim_Bukhsh_Brohi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AAllah%20Bukhsh%20Karim%20Bukhsh%20Brohi.jpg",
+        "mime": "image/jpeg",
+        "artist": "Steiner, Egon (cropped by user:Pruneau)",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "title": "File:An Oberoi Hotel employee doing Namaste, New Delhi.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d6/An_Oberoi_Hotel_employee_doing_Namaste%2C_New_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AAn%20Oberoi%20Hotel%20employee%20doing%20Namaste%2C%20New%20Delhi.jpg",
+        "mime": "image/jpeg",
+        "artist": "Saptarshi Biswas",
+        "license": "CC BY 2.0"
+      },
+      {
+        "title": "File:A tamil youth with greeting gesture.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/A_tamil_youth_with_greeting_gesture.JPG/1280px-A_tamil_youth_with_greeting_gesture.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AA%20tamil%20youth%20with%20greeting%20gesture.JPG",
+        "mime": "image/jpeg",
+        "artist": "Livingston",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:Chandigarh (North India) (399407625).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Chandigarh_%28North_India%29_%28399407625%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AChandigarh%20(North%20India)%20(399407625).jpg",
+        "mime": "image/jpeg",
+        "artist": "Steve Evans from Citizen of the World",
+        "license": "CC BY 2.0"
+      },
+      {
+        "title": "File:Aishwarya Rai Robot11.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Aishwarya_Rai_Robot11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AAishwarya%20Rai%20Robot11.jpg",
+        "mime": "image/jpeg",
+        "artist": "Bollywood Hungama",
+        "license": "CC BY 3.0"
+      },
+      {
+        "title": "File:A girl in sari standing.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/40/A_girl_in_sari_standing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AA%20girl%20in%20sari%20standing.jpg",
+        "mime": "image/jpeg",
+        "artist": "Worldizen",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "title": "File:Bandanna covering face, San Diego.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/21/Bandanna_covering_face%2C_San_Diego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABandanna%20covering%20face%2C%20San%20Diego.jpg",
+        "mime": "image/jpeg",
+        "artist": "Jason Scragz",
+        "license": "CC BY 2.0"
+      },
+      {
+        "title": "File:A namaste peace meditation near ocean.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/A_namaste_peace_meditation_near_ocean.jpg/1280px-A_namaste_peace_meditation_near_ocean.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AA%20namaste%20peace%20meditation%20near%20ocean.jpg",
+        "mime": "image/jpeg",
+        "artist": "Christopher Michel from San Francisco, USA",
+        "license": "CC BY 2.0"
+      },
+      {
+        "title": "File:A salutation to the Sunset!.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/A_salutation_to_the_Sunset%21.jpg/1280px-A_salutation_to_the_Sunset%21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AA%20salutation%20to%20the%20Sunset!.jpg",
+        "mime": "image/jpeg",
+        "artist": "Goldi tewari",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:A.P.J. Abdul Kalam is being received by the Vice President, Shri Bhairon Singh Shekhawat, the Prime Minister, Dr Manmohan Singh and the Speaker, Lok Sabha.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/A.P.J._Abdul_Kalam_is_being_received_by_the_Vice_President%2C_Shri_Bhairon_Singh_Shekhawat%2C_the_Prime_Minister%2C_Dr_Manmohan_Singh_and_the_Speaker%2C_Lok_Sabha.jpg/1280px-A.P.J._Abdul_Kalam_is_being_received_by_the_Vice_President%2C_Shri_Bhairon_Singh_Shekhawat%2C_the_Prime_Minister%2C_Dr_Manmohan_Singh_and_the_Speaker%2C_Lok_Sabha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AA.P.J.%20Abdul%20Kalam%20is%20being%20received%20by%20the%20Vice%20President%2C%20Shri%20Bhairon%20Singh%20Shekhawat%2C%20the%20Prime%20Minister%2C%20Dr%20Manmohan%20Singh%20and%20the%20Speaker%2C%20Lok%20Sabha.jpg",
+        "mime": "image/jpeg",
+        "artist": "President's Secretariat",
+        "license": "GODL-India"
+      },
+      {
+        "title": "File:\"खुरुम्जरी\" - Devanagari transliteration of \"Khurumjari\" (ꯈꯨꯔꯨꯝꯖꯔꯤ) - Translation of \"Hello\" in Meitei language (Manipuri language) - literally equivalent to \"Namaskar\" and \"Namaste\" (Red colour).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%22%E0%A4%96%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%AE%E0%A5%8D%E0%A4%9C%E0%A4%B0%E0%A5%80%22_-_Devanagari_transliteration_of_%22Khurumjari%22_%28%EA%AF%88%EA%AF%A8%EA%AF%94%EA%AF%A8%EA%AF%9D%EA%AF%96%EA%AF%94%EA%AF%A4%29_-_Translation_of_%22Hello%22_in_Meitei_language_%28Manipuri_language%29_-_literally_equivalent_to_%22Namaskar%22_and_%22Namaste%22_%28Red_colour%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3A%22%E0%A4%96%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%AE%E0%A5%8D%E0%A4%9C%E0%A4%B0%E0%A5%80%22%20-%20Devanagari%20transliteration%20of%20%22Khurumjari%22%20(%EA%AF%88%EA%AF%A8%EA%AF%94%EA%AF%A8%EA%AF%9D%EA%AF%96%EA%AF%94%EA%AF%A4)%20-%20Translation%20of%20%22Hello%22%20in%20Meitei%20language%20(Manipuri%20language)%20-%20literally%20equivalent%20to%20%22Namaskar%22%20and%20%22Namaste%22%20(Red%20colour).jpg",
+        "mime": "image/jpeg",
+        "artist": "Haoreima",
+        "license": "Public domain"
+      }
+    ]
+  },
+  {
+    "country": "germany",
+    "category": "festivals",
+    "query": "Weihnachtsmarkt Germany Christmas market stall",
+    "candidates": [
+      {
+        "title": "File:German Christmas Market - geograph.org.uk - 621071.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/German_Christmas_Market_-_geograph.org.uk_-_621071.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AGerman%20Christmas%20Market%20-%20geograph.org.uk%20-%20621071.jpg",
+        "mime": "image/jpeg",
+        "artist": "Colin Smith",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "title": "File:Weihnachtsmarkt Hildesheim.tif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Weihnachtsmarkt_Hildesheim.tif/lossless-page1-960px-Weihnachtsmarkt_Hildesheim.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AWeihnachtsmarkt%20Hildesheim.tif",
+        "mime": "image/tiff",
+        "artist": "Hildesheimer Michel",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:Münster, Platz des Westfälischen Friedens, Weihnachtsmarkt -- 2022 -- 5135.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/M%C3%BCnster%2C_Platz_des_Westf%C3%A4lischen_Friedens%2C_Weihnachtsmarkt_--_2022_--_5135.jpg/1280px-M%C3%BCnster%2C_Platz_des_Westf%C3%A4lischen_Friedens%2C_Weihnachtsmarkt_--_2022_--_5135.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AM%C3%BCnster%2C%20Platz%20des%20Westf%C3%A4lischen%20Friedens%2C%20Weihnachtsmarkt%20--%202022%20--%205135.jpg",
+        "mime": "image/jpeg",
+        "artist": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Münster, Platz des Westfälischen Friedens, Weihnachtsmarkt -- 2022 -- 5137.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/M%C3%BCnster%2C_Platz_des_Westf%C3%A4lischen_Friedens%2C_Weihnachtsmarkt_--_2022_--_5137.jpg/1280px-M%C3%BCnster%2C_Platz_des_Westf%C3%A4lischen_Friedens%2C_Weihnachtsmarkt_--_2022_--_5137.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AM%C3%BCnster%2C%20Platz%20des%20Westf%C3%A4lischen%20Friedens%2C%20Weihnachtsmarkt%20--%202022%20--%205137.jpg",
+        "mime": "image/jpeg",
+        "artist": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Münster, Syndikatplatz, Weihnachtsmarkt -- 2022 -- 5140.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/M%C3%BCnster%2C_Syndikatplatz%2C_Weihnachtsmarkt_--_2022_--_5140.jpg/1280px-M%C3%BCnster%2C_Syndikatplatz%2C_Weihnachtsmarkt_--_2022_--_5140.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AM%C3%BCnster%2C%20Syndikatplatz%2C%20Weihnachtsmarkt%20--%202022%20--%205140.jpg",
+        "mime": "image/jpeg",
+        "artist": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "country": "india",
+    "category": "family",
+    "query": "Indian family portrait India photo",
+    "candidates": [
+      {
+        "title": "File:Maharaja of Gwalior India 1907.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Maharaja_of_Gwalior_India_1907.jpg/1280px-Maharaja_of_Gwalior_India_1907.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMaharaja%20of%20Gwalior%20India%201907.jpg",
+        "mime": "image/jpeg",
+        "artist": "Internet Archive Book Images",
+        "license": "No restrictions"
+      },
+      {
+        "title": "File:Group photo of a Nair family on the Malabar coast of India - 1928.JPG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/86/Group_photo_of_a_Nair_family_on_the_Malabar_coast_of_India_-_1928.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AGroup%20photo%20of%20a%20Nair%20family%20on%20the%20Malabar%20coast%20of%20India%20-%201928.JPG",
+        "mime": "image/jpeg",
+        "artist": "Unknown authorUnknown author",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:Major Rajyavardhan Singh Rathore the 34-year-old officer of Indian Army represented India in double Trap Shooting at the Athens Olympics and won Silver Medal. The officer hails from an Army Family of Rajasthan.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Major_Rajyavardhan_Singh_Rathore_the_34-year-old_officer_of_Indian_Army_represented_India_in_double_Trap_Shooting_at_the_Athens_Olympics_and_won_Silver_Medal._The_officer_hails_from_an_Army_Family_of_Rajasthan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMajor%20Rajyavardhan%20Singh%20Rathore%20the%2034-year-old%20officer%20of%20Indian%20Army%20represented%20India%20in%20double%20Trap%20Shooting%20at%20the%20Athens%20Olympics%20and%20won%20Silver%20Medal.%20The%20officer%20hails%20from%20an%20Army%20Family%20of%20Rajasthan.jpg",
+        "mime": "image/jpeg",
+        "artist": "Government of India",
+        "license": "GODL-India"
+      },
+      {
+        "title": "File:The Union Minister for Health and Family Welfare, Dr. Harsh Vardhan addressing at the “8th Health Insurance Summit 2014” organised by the Confederation of Indian Industry (CII), in New Delhi on August 27, 2014 (1).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/The_Union_Minister_for_Health_and_Family_Welfare%2C_Dr._Harsh_Vardhan_addressing_at_the_%E2%80%9C8th_Health_Insurance_Summit_2014%E2%80%9D_organised_by_the_Confederation_of_Indian_Industry_%28CII%29%2C_in_New_Delhi_on_August_27%2C_2014_%281%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AThe%20Union%20Minister%20for%20Health%20and%20Family%20Welfare%2C%20Dr.%20Harsh%20Vardhan%20addressing%20at%20the%20%E2%80%9C8th%20Health%20Insurance%20Summit%202014%E2%80%9D%20organised%20by%20the%20Confederation%20of%20Indian%20Industry%20(CII)%2C%20in%20New%20Delhi%20on%20August%2027%2C%202014%20(1).jpg",
+        "mime": "image/jpeg",
+        "artist": "Ministry of Health and Family Welfare",
+        "license": "GODL-India"
+      },
+      {
+        "title": "File:A Guddee Family, 22734001.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/A_Guddee_Family%2C_22734001.jpg/1280px-A_Guddee_Family%2C_22734001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AA%20Guddee%20Family%2C%2022734001.jpg",
+        "mime": "image/jpeg",
+        "artist": "Philip Henry Egerton",
+        "license": "Public domain"
+      }
+    ]
+  },
+  {
+    "country": "germany",
+    "category": "family",
+    "query": "Familienfeier Tisch",
+    "candidates": [
+      {
+        "title": "File:1951-10-09 Marie Krüger, Bärbel Heine, Musiklehrer Theodor Krüger, Helene Mohrbotter, Erna Krüger (Hochzeit Hans Krüger und Lieselotte), Kreuzgarten, Celle.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/1951-10-09_Marie_Kr%C3%BCger%2C_B%C3%A4rbel_Heine%2C_Musiklehrer_Theodor_Kr%C3%BCger%2C_Helene_Mohrbotter%2C_Erna_Kr%C3%BCger_%28Hochzeit_Hans_Kr%C3%BCger_und_Lieselotte%29%2C_Kreuzgarten%2C_Celle.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3A1951-10-09%20Marie%20Kr%C3%BCger%2C%20B%C3%A4rbel%20Heine%2C%20Musiklehrer%20Theodor%20Kr%C3%BCger%2C%20Helene%20Mohrbotter%2C%20Erna%20Kr%C3%BCger%20(Hochzeit%20Hans%20Kr%C3%BCger%20und%20Lieselotte)%2C%20Kreuzgarten%2C%20Celle.jpg",
+        "mime": "image/jpeg",
+        "artist": "Theodor Krüger",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "country": "germany",
+    "category": "work",
+    "query": "cat:Category:Open plan offices",
+    "candidates": [
+      {
+        "title": "File:Peter Celsing kontor 1967.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/59/Peter_Celsing_kontor_1967.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3APeter%20Celsing%20kontor%201967.jpg",
+        "mime": "image/jpeg",
+        "artist": "okänt, unbekannt",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:Bundesarchiv Bild 183-B00195, Wehrmeldeamt, Büroarbeit.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/09/Bundesarchiv_Bild_183-B00195%2C_Wehrmeldeamt%2C_B%C3%BCroarbeit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv%20Bild%20183-B00195%2C%20Wehrmeldeamt%2C%20B%C3%BCroarbeit.jpg",
+        "mime": "image/jpeg",
+        "artist": "Unknown authorUnknown author",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "title": "File:OpenPlanRedBalloon1.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/OpenPlanRedBalloon1.jpg/1280px-OpenPlanRedBalloon1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AOpenPlanRedBalloon1.jpg",
+        "mime": "image/jpeg",
+        "artist": "VeronicaTherese",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:Architects-office.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Architects-office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AArchitects-office.jpg",
+        "mime": "image/jpeg",
+        "artist": "Employee of the Office of War Information",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:32B Secretary Treasurer Office.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/32B_Secretary_Treasurer_Office.jpg/1280px-32B_Secretary_Treasurer_Office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3A32B%20Secretary%20Treasurer%20Office.jpg",
+        "mime": "image/jpeg",
+        "artist": "Unknown authorUnknown author",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:Intotalo avokonttori.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Intotalo_avokonttori.jpg/1280px-Intotalo_avokonttori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3AIntotalo%20avokonttori.jpg",
+        "mime": "image/jpeg",
+        "artist": "Mediakylpy, Tuomas Kaakinen",
+        "license": "CC BY 2.5"
+      },
+      {
+        "title": "File:Good Smile Company offices ladies.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Good_Smile_Company_offices_ladies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AGood%20Smile%20Company%20offices%20ladies.jpg",
+        "mime": "image/jpeg",
+        "artist": "Danny Choo",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "title": "File:Photograph of the Division of Classification and Cataloging, 1937.tif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Photograph_of_the_Division_of_Classification_and_Cataloging%2C_1937.tif/lossy-page1-1280px-Photograph_of_the_Division_of_Classification_and_Cataloging%2C_1937.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3APhotograph%20of%20the%20Division%20of%20Classification%20and%20Cataloging%2C%201937.tif",
+        "mime": "image/tiff",
+        "artist": "Unknown authorUnknown author or not provided",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:30134 jissekiimage3.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/30134_jissekiimage3.JPG/1280px-30134_jissekiimage3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3A30134%20jissekiimage3.JPG",
+        "mime": "image/jpeg",
+        "artist": "MUGENUP",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "title": "File:Employees at Softcrylic LLC development center.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/50/Employees_at_Softcrylic_LLC_development_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AEmployees%20at%20Softcrylic%20LLC%20development%20center.jpg",
+        "mime": "image/jpeg",
+        "artist": "Technologyrecipe",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Office-landscape-plan.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/07/Office-landscape-plan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AOffice-landscape-plan.jpg",
+        "mime": "image/jpeg",
+        "artist": "Newell Post at English Wikipedia",
+        "license": "Public domain"
+      },
+      {
+        "title": "File:Executive at Work - Techno Brain BPO Kenya Production Floor.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Executive_at_Work_-_Techno_Brain_BPO_Kenya_Production_Floor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File%3AExecutive%20at%20Work%20-%20Techno%20Brain%20BPO%20Kenya%20Production%20Floor.jpg",
+        "mime": "image/jpeg",
+        "artist": "Techno Brain BPO ITES",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "File:Lone office worker (Unsplash).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Lone_office_worker_%28Unsplash%29.jpg/1280px-Lone_office_worker_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3ALone%20office%20worker%20(Unsplash).jpg",
+        "mime": "image/jpeg",
+        "artist": "Jadon Barnes xjadonx",
+        "license": "CC0"
+      },
+      {
+        "title": "File:345 Adelaide - Alternate Layout -2 (5364785830).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/345_Adelaide_-_Alternate_Layout_-2_%285364785830%29.jpg/1280px-345_Adelaide_-_Alternate_Layout_-2_%285364785830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File%3A345%20Adelaide%20-%20Alternate%20Layout%20-2%20(5364785830).jpg",
+        "mime": "image/jpeg",
+        "artist": "Mike Beltzner",
+        "license": "CC BY-SA 2.0"
+      }
+    ]
+  }
+]
