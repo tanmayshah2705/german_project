@@ -1,8 +1,10 @@
 import { useMemo, useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { Check, RotateCcw, Search } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { useProgress } from '../contexts/ProgressContext';
+import { useQueryState } from '../hooks/useQueryState';
+import { Select } from '../components/Select';
 import { vocabulary } from '../data/vocabulary';
 import { categories } from '../data/categories';
 import type { CategoryId } from '../types';
@@ -10,24 +12,29 @@ import type { CategoryId } from '../types';
 type ViewMode = 'flashcards' | 'browse';
 type LearnedFilter = 'all' | 'learned' | 'unlearned';
 
-function isCategoryId(value: string | null): value is CategoryId {
+function isCategoryId(value: string): value is CategoryId {
   return categories.some((category) => category.id === value);
 }
 
 export function VocabularyPage() {
-  const [searchParams] = useSearchParams();
   const { t, pick } = useLanguage();
   const { progress, setVocabularyLearned } = useProgress();
 
-  const paramCategory = searchParams.get('category');
   const [view, setView] = useState<ViewMode>('flashcards');
-  const [query, setQuery] = useState('');
+  // Search text lives in the URL so a link such as
+  // /vocabulary?category=food&q=Brot arrives with the box already filled in.
+  const [query, setQuery] = useQueryState('q', '');
   const [filter, setFilter] = useState<LearnedFilter>('all');
-  const [categoryFilter, setCategoryFilter] = useState<CategoryId | 'all'>(
-    isCategoryId(paramCategory) ? paramCategory : 'all',
-  );
+  // Category lives in the URL only — one source of truth for one control.
+  const [categoryParam, setCategoryParam] = useQueryState('category', 'all');
+  const categoryFilter: CategoryId | 'all' = isCategoryId(categoryParam) ? categoryParam : 'all';
   const [cardIndex, setCardIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
+
+  const selectCategory = (next: string) => {
+    setCategoryParam(next);
+    setCardIndex(0);
+  };
 
   const filtered = useMemo(() => {
     const needle = query.trim().toLowerCase();
@@ -111,42 +118,43 @@ export function VocabularyPage() {
             onChange={(event) => {
               setQuery(event.target.value);
               setCardIndex(0);
+              setFlipped(false);
             }}
             placeholder={t('vocab.searchPlaceholder')}
             className="w-full rounded-xl border border-ink/12 bg-white py-2.5 pl-9 pr-3 text-sm focus:border-saffron focus:outline-none"
           />
         </label>
 
-        <select
+        <Select
+          controlId="vocab-filter-learned"
+          label={t('vocab.filterByProgress')}
+          hideLabel
           value={filter}
-          onChange={(event) => {
-            setFilter(event.target.value as LearnedFilter);
+          onChange={(next) => {
+            setFilter(next as LearnedFilter);
             setCardIndex(0);
           }}
-          className="rounded-xl border border-ink/12 bg-white px-3 py-2.5 text-sm"
-          aria-label={t('common.filter')}
-        >
-          <option value="all">{t('vocab.filterAll')}</option>
-          <option value="unlearned">{t('vocab.filterUnlearned')}</option>
-          <option value="learned">{t('vocab.filterLearned')}</option>
-        </select>
+          options={[
+            { value: 'all', label: t('vocab.filterAll') },
+            { value: 'unlearned', label: t('vocab.filterUnlearned') },
+            { value: 'learned', label: t('vocab.filterLearned') },
+          ]}
+        />
 
-        <select
+        <Select
+          controlId="vocab-filter-category"
+          label={t('vocab.filterByCategory')}
+          hideLabel
           value={categoryFilter}
-          onChange={(event) => {
-            setCategoryFilter(event.target.value as CategoryId | 'all');
-            setCardIndex(0);
-          }}
-          className="rounded-xl border border-ink/12 bg-white px-3 py-2.5 text-sm"
-          aria-label={t('common.filter')}
-        >
-          <option value="all">{t('vocab.filterAll')}</option>
-          {categories.map((category) => (
-            <option key={category.id} value={category.id}>
-              {pick(category.name)}
-            </option>
-          ))}
-        </select>
+          onChange={selectCategory}
+          options={[
+            { value: 'all', label: t('vocab.filterAllCategories') },
+            ...categories.map((category) => ({
+              value: category.id as string,
+              label: pick(category.name),
+            })),
+          ]}
+        />
       </div>
 
       {filtered.length === 0 && (
@@ -244,12 +252,10 @@ export function VocabularyPage() {
                     {learned ? t('vocab.learned') : t('vocab.markLearned')}
                   </button>
                 </div>
-                {current !== undefined && (
-                  <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-                    <span className="font-semibold">{t('vocab.example')}:</span> „{entry.exampleGerman}“ —{' '}
-                    {entry.exampleEnglish}
-                  </p>
-                )}
+                <p className="mt-3 text-sm leading-relaxed text-ink-soft">
+                  <span className="font-semibold">{t('vocab.example')}:</span> „{entry.exampleGerman}“ —{' '}
+                  {entry.exampleEnglish}
+                </p>
                 <p className="mt-2 text-sm leading-relaxed text-ink-muted">
                   {pick(entry.culturalContext)}
                 </p>

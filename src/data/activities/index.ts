@@ -48,16 +48,38 @@ export function checkSentenceAnswer(activity: Activity, answer: string): boolean
 }
 
 /**
- * Verifies a matching submission: a map of german → english.
- * All pairs must be matched correctly.
+ * Verifies a matching submission.
+ *
+ * `choices[rowIndex]` is the index of the option the learner picked for that
+ * row, or null when the row is untouched. Rows are addressed by position, not
+ * by their German headword: two rows that happen to show the same word must
+ * still be answerable independently.
  */
-export function checkMatchingAnswer(
+export function checkMatchingRows(
   activity: Activity,
-  answer: Record<string, string>,
+  choices: readonly (number | null)[],
 ): boolean {
   if (activity.content.kind !== 'matching') return false;
-  return activity.content.pairs.every(
-    (pair) => normalize(answer[pair.german] ?? '') === normalize(pair.english),
+  const pairs = activity.content.pairs;
+  if (choices.length !== pairs.length) return false;
+  return pairs.every((pair, rowIndex) => {
+    const picked = choices[rowIndex];
+    if (picked === null || picked === undefined) return false;
+    const option = pairs[picked];
+    if (!option) return false;
+    return normalize(option.english) === normalize(pair.english);
+  });
+}
+
+/** Whether every row of a matching activity has been answered. */
+export function isMatchingComplete(
+  activity: Activity,
+  choices: readonly (number | null)[],
+): boolean {
+  if (activity.content.kind !== 'matching') return false;
+  return (
+    choices.length === activity.content.pairs.length &&
+    choices.every((choice) => choice !== null && choice !== undefined)
   );
 }
 

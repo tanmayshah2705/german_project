@@ -1,26 +1,35 @@
 import { useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { ChevronDown, ChevronUp, ArrowRight } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
+import { useQueryState } from '../hooks/useQueryState';
 import { categories } from '../data/categories';
 import { getComparisonByCategory } from '../data/comparisons';
+import { getQuizMetaByCategory } from '../data/quizzes';
 import { getVocabularyByIds } from '../data/vocabulary';
 import { CategoryIcon } from '../components/CategoryIcon';
 import type { CategoryId } from '../types';
 
-function isCategoryId(value: string | null): value is CategoryId {
+function isCategoryId(value: string): value is CategoryId {
   return categories.some((category) => category.id === value);
 }
 
 export function ComparePage() {
-  const [searchParams] = useSearchParams();
   const { t, pick } = useLanguage();
-  const param = searchParams.get('category');
-  const [selected, setSelected] = useState<CategoryId>(isCategoryId(param) ? param : 'food');
+  // The URL holds the selected category, so this picker has exactly one
+  // source of truth and cannot drift out of sync with a second copy.
+  const [categoryParam, setCategoryParam] = useQueryState('category', 'food');
+  const selected: CategoryId = isCategoryId(categoryParam) ? categoryParam : 'food';
   const [openInsight, setOpenInsight] = useState<number | null>(null);
+
+  const selectCategory = (next: CategoryId) => {
+    setCategoryParam(next);
+    setOpenInsight(null);
+  };
 
   const comparison = getComparisonByCategory(selected);
   const vocab = getVocabularyByIds(comparison?.vocabularyIds ?? []);
+  const quizId = getQuizMetaByCategory(selected)?.id;
 
   return (
     <div className="container-page animate-fade-up py-12">
@@ -29,17 +38,13 @@ export function ComparePage() {
       <p className="mt-4 max-w-2xl leading-relaxed text-ink-soft">{t('compare.intro')}</p>
 
       {/* Category picker */}
-      <div className="mt-8 flex flex-wrap gap-2" role="tablist" aria-label={t('nav.compare')}>
+      <div className="mt-8 flex flex-wrap gap-2" role="group" aria-label={t('nav.compare')}>
         {categories.map((item) => (
           <button
             key={item.id}
             type="button"
-            role="tab"
-            aria-selected={item.id === selected}
-            onClick={() => {
-              setSelected(item.id);
-              setOpenInsight(null);
-            }}
+            aria-pressed={item.id === selected}
+            onClick={() => selectCategory(item.id)}
             className={`chip transition-colors ${
               item.id === selected
                 ? 'bg-forest text-ivory-50'
@@ -181,10 +186,12 @@ export function ComparePage() {
               {t('compare.practiceVocab')}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
-            <Link to={`/quizzes/${selected === 'food' ? 'quiz-food' : `quiz-${selected}`}`} className="btn-primary">
-              {t('compare.takeQuiz')}
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
+            {quizId && (
+              <Link to={`/quizzes/${quizId}`} className="btn-primary">
+                {t('compare.takeQuiz')}
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            )}
           </nav>
         </>
       )}

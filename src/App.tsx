@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { Suspense, lazy, useEffect, type ComponentType } from 'react';
 import { Route, Routes, useLocation } from 'react-router-dom';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
@@ -14,8 +14,36 @@ import { QuizPage } from './pages/QuizPage';
 import { ActivitiesPage } from './pages/ActivitiesPage';
 import { ActivityPage } from './pages/ActivityPage';
 import { ProgressPage } from './pages/ProgressPage';
-import { SearchPage } from './pages/SearchPage';
 import { NotFoundPage } from './pages/NotFoundPage';
+/**
+ * Phase 2 pages are loaded on demand: the original learning flows stay in the
+ * initial bundle, while the games and cultural explorers arrive as their own
+ * chunks only when a learner opens them.
+ */
+const lazyPage = <T extends Record<string, unknown>>(
+  loader: () => Promise<T>,
+  name: keyof T,
+) => lazy(async () => ({ default: (await loader())[name] as ComponentType }));
+
+const GamesPage = lazyPage(() => import('./pages/GamesPage'), 'GamesPage');
+/** The shared content index only ships with the route that needs it. */
+const SearchPage = lazyPage(() => import('./pages/SearchPage'), 'SearchPage');
+const KulturKampfPage = lazyPage(() => import('./pages/KulturKampfPage'), 'KulturKampfPage');
+const KulturdetektivPage = lazyPage(() => import('./pages/KulturdetektivPage'), 'KulturdetektivPage');
+const EscapeDeutschlandPage = lazyPage(
+  () => import('./pages/EscapeDeutschlandPage'),
+  'EscapeDeutschlandPage',
+);
+const MiniGamesPage = lazyPage(() => import('./pages/MiniGamesPage'), 'MiniGamesPage');
+const PronunciationPage = lazyPage(() => import('./pages/PronunciationPage'), 'PronunciationPage');
+const MapsPage = lazyPage(() => import('./pages/MapsPage'), 'MapsPage');
+const FestivalsPage = lazyPage(() => import('./pages/FestivalsPage'), 'FestivalsPage');
+const FoodPage = lazyPage(() => import('./pages/FoodPage'), 'FoodPage');
+const MythRealityPage = lazyPage(() => import('./pages/MythRealityPage'), 'MythRealityPage');
+const ExpressionsPage = lazyPage(() => import('./pages/ExpressionsPage'), 'ExpressionsPage');
+const ScenariosPage = lazyPage(() => import('./pages/ScenariosPage'), 'ScenariosPage');
+const AchievementsPage = lazyPage(() => import('./pages/AchievementsPage'), 'AchievementsPage');
+const FinalChallengePage = lazyPage(() => import('./pages/FinalChallengePage'), 'FinalChallengePage');
 
 /** Scrolls to top on route change (except for in-page anchors). */
 function ScrollToTop() {
@@ -32,6 +60,9 @@ export function App() {
       <ScrollToTop />
       <Header />
       <main className="flex-1">
+        <Suspense
+          fallback={<p className="container-page py-16 text-ink-soft">Wird geladen …</p>}
+        >
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/explore" element={<ExplorePage />} />
@@ -47,8 +78,25 @@ export function App() {
           <Route path="/activities/:category" element={<ActivityPage />} />
           <Route path="/progress" element={<ProgressPage />} />
           <Route path="/search" element={<SearchPage />} />
+
+          {/* Phase 2: games, cultural exploration and language practice. */}
+          <Route path="/games" element={<GamesPage />} />
+          <Route path="/games/kultur-kampf" element={<KulturKampfPage />} />
+          <Route path="/games/kulturdetektiv" element={<KulturdetektivPage />} />
+          <Route path="/games/escape-deutschland" element={<EscapeDeutschlandPage />} />
+          <Route path="/mini-games/:gameId" element={<MiniGamesPage />} />
+          <Route path="/pronunciation" element={<PronunciationPage />} />
+          <Route path="/maps" element={<MapsPage />} />
+          <Route path="/festivals" element={<FestivalsPage />} />
+          <Route path="/food" element={<FoodPage />} />
+          <Route path="/myths" element={<MythRealityPage />} />
+          <Route path="/expressions" element={<ExpressionsPage />} />
+          <Route path="/scenarios" element={<ScenariosPage />} />
+          <Route path="/achievements" element={<AchievementsPage />} />
+          <Route path="/challenge" element={<FinalChallengePage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
+        </Suspense>
       </main>
       <Footer />
     </div>

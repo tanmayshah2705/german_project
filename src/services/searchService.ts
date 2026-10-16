@@ -18,6 +18,15 @@ import { activities } from '../data/activities';
 import { quizMetas } from '../data/quizzes';
 import { categories } from '../data/categories';
 import { allCulturalTopics } from '../data/cultures';
+import { festivals } from '../data/festivals';
+import { foodItems } from '../data/foods';
+import { mapRegions } from '../data/regions';
+import { germanExpressions } from '../data/expressions';
+import { pronunciationSounds } from '../data/pronunciation';
+import { scenarios } from '../data/scenarios';
+import { miniGames } from '../data/miniGames';
+import { escapeLevels } from '../games/escapeDeutschland/levels';
+import { detectiveCases } from '../games/kulturdetektiv/cases';
 
 interface IndexedResult {
   result: SearchResult;
@@ -86,13 +95,15 @@ function buildIndex(): IndexedResult[] {
   }
 
   // Vocabulary — search German word AND English meaning.
+  // The result links to the vocabulary browser for that category (it used to
+  // point at the lesson route, which sent learners to the wrong page).
   for (const entry of vocabulary) {
     push(
       'vocabulary',
       entry.id,
       `${entry.article ? `${entry.article} ` : ''}${entry.germanWord}`,
       `${entry.englishMeaning} — ${entry.exampleGerman}`,
-      `/learn/${entry.category}`,
+      `/vocabulary?category=${entry.category}&q=${encodeURIComponent(entry.germanWord)}`,
       4,
     );
   }
@@ -110,6 +121,110 @@ function buildIndex(): IndexedResult[] {
   // Categories.
   for (const category of categories) {
     push('category', category.id, category.name.de, category.tagline.de, `/explore?category=${category.id}`, 2);
+  }
+
+  // Games and mini activities.
+  push('game', 'kultur-kampf', 'Kultur-Kampf', 'Strategie trifft Sprache — Brettspiel mit Deutsch-Aufgaben.', '/games/kultur-kampf', 8);
+  push('game', 'kulturdetektiv', 'Der Kulturdetektiv', 'Lies deutsche Hinweise und löse einen Fall.', '/games/kulturdetektiv', 8);
+  push(
+    'game',
+    'escape-deutschland',
+    'Escape Deutschland',
+    'Fünf Etappen: Durchsage am Bahnhof, Bäckerei, Café, Universität, Weihnachtsmarkt.',
+    '/games/escape-deutschland',
+    8,
+  );
+  // Each stage is searchable by its own location, so “Bahnhof” finds the stage.
+  for (const level of escapeLevels) {
+    push(
+      'game',
+      level.id,
+      `${level.titleGerman} — Escape Deutschland`,
+      `${level.locationGerman}. ${level.storyGerman}`,
+      '/games/escape-deutschland',
+      4,
+    );
+  }
+  // Detective cases are searchable by case name.
+  for (const caseData of detectiveCases) {
+    push(
+      'game',
+      caseData.id,
+      caseData.titleGerman,
+      `${caseData.setting}. ${caseData.intro}`,
+      '/games/kulturdetektiv',
+      4,
+    );
+  }
+  for (const game of miniGames) {
+    push('game', game.id, game.title.de, game.description.de, `/mini-games/${game.id}`, 5);
+  }
+  push('scenario', 'scenarios', 'Alltagssituationen', 'Kurze deutsche Gespräche mit Entscheidungen.', '/scenarios', 5);
+
+  // Festivals.
+  for (const festival of festivals) {
+    push(
+      'festival',
+      festival.id,
+      festival.nameGerman,
+      `${festival.period.de} — ${festival.description.de}`,
+      '/festivals',
+      6,
+    );
+  }
+
+  // Food.
+  for (const item of foodItems) {
+    push(
+      'food',
+      item.id,
+      item.germanName ?? item.name,
+      `${item.description.de} — ${item.germanSentence}`,
+      '/food',
+      6,
+    );
+  }
+
+  // Map regions.
+  for (const region of mapRegions) {
+    push(
+      'region',
+      region.id,
+      region.name.de,
+      `${region.context.de} ${region.languageNotes.de}`,
+      '/maps',
+      5,
+    );
+  }
+
+  // Expressions — search the German expression and its meaning.
+  for (const expression of germanExpressions) {
+    push(
+      'expression',
+      expression.id,
+      expression.expression,
+      `${expression.meaning.de} ${expression.situation.de}`,
+      '/expressions',
+      6,
+    );
+  }
+
+  // Pronunciation — indexed under the symbol *and* its descriptive name, so
+  // “Umlaut”, “ch” and “Aussprache” all find the right entry.
+  for (const sound of pronunciationSounds) {
+    push(
+      'pronunciation',
+      sound.id,
+      `${sound.symbol} — ${sound.title.de}`,
+      `${sound.explanation.de} ${sound.examples.map((example) => example.word).join(', ')}`,
+      '/pronunciation',
+      5,
+    );
+  }
+
+  // Scenario titles (the runner lives on /scenarios).
+  for (const scenario of scenarios) {
+    push('scenario', scenario.id, scenario.title.de, scenario.context.de, '/scenarios', 5);
   }
 
   return entries;

@@ -1,7 +1,8 @@
-import { useEffect, useMemo, useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { useMemo } from 'react';
+import { Link } from 'react-router-dom';
 import { Search } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
+import { useQueryState } from '../hooks/useQueryState';
 import { searchContent } from '../services/searchService';
 
 const TYPE_LABEL_KEYS: Record<string, string> = {
@@ -12,24 +13,22 @@ const TYPE_LABEL_KEYS: Record<string, string> = {
   activity: 'search.type.activity',
   quiz: 'search.type.quiz',
   category: 'search.type.category',
+  game: 'search.type.game',
+  festival: 'search.type.festival',
+  food: 'search.type.food',
+  region: 'search.type.region',
+  expression: 'search.type.expression',
+  pronunciation: 'search.type.pronunciation',
+  scenario: 'search.type.scenario',
 };
 
 export function SearchPage() {
-  const [searchParams, setSearchParams] = useSearchParams();
   const { t } = useLanguage();
-  const initial = searchParams.get('q') ?? '';
-  const [query, setQuery] = useState(initial);
-
-  useEffect(() => {
-    setQuery(initial);
-  }, [initial]);
+  // The query string is the single source of truth, so the input and the
+  // results can never disagree about what is being searched for.
+  const [query, setQuery] = useQueryState('q', '');
 
   const results = useMemo(() => searchContent(query), [query]);
-
-  const submit = (value: string) => {
-    setQuery(value);
-    setSearchParams(value ? { q: value } : {}, { replace: true });
-  };
 
   return (
     <div className="container-page animate-fade-up py-12">
@@ -45,7 +44,7 @@ export function SearchPage() {
         <input
           type="search"
           value={query}
-          onChange={(event) => submit(event.target.value)}
+          onChange={(event) => setQuery(event.target.value)}
           placeholder={t('search.placeholder')}
           className="w-full rounded-2xl border border-ink/12 bg-white py-4 pl-12 pr-4 text-base shadow-card focus:border-saffron focus:outline-none"
           autoFocus
