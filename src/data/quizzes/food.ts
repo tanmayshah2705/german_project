@@ -17,7 +17,7 @@ export const foodQuizQuestions: QuizQuestion[] = [
     category: 'food',
     type: 'multipleChoice',
     difficulty: 'A1',
-    questionGerman: 'Wie sagt man „Guten Appetit“ vor dem Essen?',
+    questionGerman: 'Was sagen Deutsche vor dem Essen??',
     questionEnglish: 'What do Germans say before a meal?',
     options: ['Guten Appetit!', 'Gute Nacht!', 'Viel Glück!'],
     correctAnswer: 0,
