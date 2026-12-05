@@ -32,6 +32,7 @@ export const strings: Record<string, Localized> = {
   'nav.achievements': { de: 'Erfolge', en: 'Achievements' },
   'nav.finalChallenge': { de: 'Abschluss-Challenge', en: 'Final challenge' },
   'nav.scenarios': { de: 'Situationen', en: 'Scenarios' },
+  'nav.review': { de: 'Wiederholung', en: 'Review' },
   'nav.miniGames': { de: 'Kleine Übungen', en: 'Mini activities' },
   'nav.more': { de: 'Mehr', en: 'More' },
 

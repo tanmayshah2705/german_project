@@ -17,6 +17,7 @@ import {
   createInitialBoard,
   goatsOnBoard,
   legalMoves,
+  passTurn,
   suggestGoatMove,
 } from '../games/kulturKampf/board';
 import type { BoardState, Move } from '../games/kulturKampf/board';
@@ -24,6 +25,7 @@ import { challengesForDifficulty } from '../games/kulturKampf/challenges';
 import { getVocabularyByIds } from '../data/vocabulary';
 import { lessons } from '../data/lessons';
 import { recordGameUnit } from '../services/progressService';
+import { pickNext, remember } from '../services/contentSelection';
 import { trackEvent } from '../services/rewardService';
 import type { Difficulty } from '../types';
 
@@ -50,7 +52,8 @@ export function KulturKampfPage() {
   const [selected, setSelected] = useState<number | null>(null);
   const [log, setLog] = useState<LanguageLog[]>([]);
   const [pendingChallenge, setPendingChallenge] = useState<number | null>(null);
-  const [bonusPending, setBonusPending] = useState(false);
+  /** A correctly answered Sprachzug: the tiger must skip its next move. */
+  const [skipTiger, setSkipTiger] = useState(false);
   const [hintsUsed, setHintsUsed] = useState(0);
   const [turnsPlayed, setTurnsPlayed] = useState(0);
   const [hintMove, setHintMove] = useState<Move | null>(null);
@@ -60,62 +63,111 @@ export function KulturKampfPage() {
   const moves = useMemo(() => legalMoves(board), [board]);
   const goatMoves = board.turn === 'goat' ? moves : [];
 
+  /**
+   * Challenge selection with memory.
+   *
+   * The old code indexed the pool by turn number, so a match asked every third
+   * task and two matches in a row were identical. The seed changes once per
+   * match and the recent list keeps the last three ids out of the running, so
+   * replays differ — while the choice stays a pure function of state, which
+   * means a re-render can never swap the question a learner is reading.
+   */
+  const [matchSeed, setMatchSeed] = useState(() => Math.floor(Math.random() * 1e9));
+  const [recentChallenges, setRecentChallenges] = useState<string[]>([]);
+  const activeChallenge =
+    pendingChallenge !== null ? pickNext(challengePool, recentChallenges, matchSeed + pendingChallenge) : null;
+
   const record = progress.games.find((game) => game.gameId === 'kultur-kampf');
   const attempts = record?.units.find((unit) => unit.unitId === 'kampf-match')?.attempts ?? 0;
 
   /* ------------------------------------------------------------ game flow */
 
-  const startMatch = () => {
-    setBoard(createInitialBoard());
-    setSelected(null);
-    setLog([]);
-    setPendingChallenge(null);
-    setBonusPending(false);
-    setHintsUsed(0);
-    setTurnsPlayed(0);
-    setHintMove(null);
-    setSaved(false);
-    setPhase('play');
-  };
+  /**
+   * The tiger's pending move. One ref for the whole component, so a restart or
+   * a finished match can cancel an AI move that is still "thinking" instead of
+   * letting it overwrite the fresh board 550 ms later.
+   */
+  const tigerTimer = useRef<number | null>(null);
+
+  const cancelTigerMove = useCallback(() => {
+    if (tigerTimer.current !== null) {
+      window.clearTimeout(tigerTimer.current);
+      tigerTimer.current = null;
+    }
+  }, []);
+
+  // Also runs on unmount: a route change must not leave a timer behind. The ref
+  // is cleared together with the timer, because under StrictMode's double-invoke
+  // the effect below must not believe a cleared timer is still live.
+  useEffect(() => cancelTigerMove, [cancelTigerMove]);
 
   const finish = useCallback(
     (finalBoard: BoardState, finalLog: LanguageLog[], finalHints: number, turns: number) => {
+      cancelTigerMove();
       setBoard(finalBoard);
       setLog(finalLog);
       setHintsUsed(finalHints);
       setTurnsPlayed(turns);
       setPhase('result');
     },
-    [],
+    [cancelTigerMove],
   );
 
-  // The tiger answers after the learner's move. The timer is cleared on unmount
-  // so a fast restart cannot leave a stale move behind.
-  const tigerTimer = useRef<number | null>(null);
-  useEffect(() => () => {
-    if (tigerTimer.current !== null) window.clearTimeout(tigerTimer.current);
-  }, []);
+  const startMatch = () => {
+    cancelTigerMove();
+    setBoard(createInitialBoard());
+    setSelected(null);
+    setLog([]);
+    setPendingChallenge(null);
+    setSkipTiger(false);
+    setHintsUsed(0);
+    setTurnsPlayed(0);
+    setHintMove(null);
+    setSaved(false);
+    // New match, new draw from the exercise pool.
+    setMatchSeed(Math.floor(Math.random() * 1e9));
+    setRecentChallenges([]);
+    setPhase('play');
+  };
 
-  const advanceTiger = useCallback(
-    (afterBoard: BoardState, skipTiger: boolean, currentLog: LanguageLog[], currentHints: number, turns: number) => {
-      if (afterBoard.winner) {
-        finish(afterBoard, currentLog, currentHints, turns);
+  /**
+   * The tiger's turn — owned by exactly one place.
+   *
+   * The opening move, the reply to the learner's move and the response to a
+   * language task are the same state transition: "it is the tiger's turn and
+   * nothing else is pending". Deriving it from state, instead of calling it
+   * from three different event handlers, is what removes the reported defect.
+   * The tiger used to be moved only from the learner's move — so the opening
+   * turn (the rules say the tigers move first) and the turn handed back after a
+   * correctly answered Sprachzug never resolved, and the status stayed on
+   * "Der Tiger überlegt …" forever while every board click was ignored.
+   */
+  useEffect(() => {
+    if (phase !== 'play' || board.winner || board.turn !== 'tiger') return;
+    if (pendingChallenge !== null) return; // the language task comes first
+
+    if (skipTiger) {
+      // Correct answer: the tiger loses its move — but the turn still passes.
+      setSkipTiger(false);
+      const passed = passTurn(board);
+      if (passed.winner) finish(passed, log, hintsUsed, turnsPlayed);
+      else setBoard(passed);
+      return;
+    }
+
+    if (tigerTimer.current !== null) return; // a move is already on its way
+    tigerTimer.current = window.setTimeout(() => {
+      tigerTimer.current = null;
+      const move = chooseTigerMove(board);
+      if (!move) {
+        finish(board, log, hintsUsed, turnsPlayed);
         return;
       }
-      if (skipTiger) return; // the Sprachzug bonus: the tiger loses its move
-      tigerTimer.current = window.setTimeout(() => {
-        const move = chooseTigerMove(afterBoard);
-        if (!move) {
-          finish(afterBoard, currentLog, currentHints, turns);
-          return;
-        }
-        const next = applyMove(afterBoard, move);
-        if (next.winner) finish(next, currentLog, currentHints, turns);
-        else setBoard(next);
-      }, 550);
-    },
-    [finish],
-  );
+      const next = applyMove(board, move);
+      if (next.winner) finish(next, log, hintsUsed, turnsPlayed);
+      else setBoard(next);
+    }, 550);
+  }, [phase, board, pendingChallenge, skipTiger, log, hintsUsed, turnsPlayed, finish]);
 
   const playMove = (move: Move) => {
     const next = applyMove(board, move);
@@ -124,22 +176,21 @@ export function KulturKampfPage() {
     setSelected(null);
     setHintMove(null);
     setTurnsPlayed((turns) => turns + 1);
-    // Every second goat turn asks a German question: comprehension affects the
-    // board without interrupting every single move.
     const turnNumber = turnsPlayed + 1;
     if (next.winner) {
       finish(next, log, hintsUsed, turnNumber);
       return;
     }
-    if (turnNumber % 2 === 0) {
+    // Every second goat turn asks a German question: comprehension affects the
+    // board without interrupting every single move. The tiger then waits for
+    // the answer — the effect above owns its move.
+    if (turnNumber % 2 === 0 && challengePool.length > 0) {
       setPendingChallenge(turnNumber);
-      return;
     }
-    advanceTiger(next, bonusPending, log, hintsUsed, turnNumber);
   };
 
   const resolveChallenge = (result: ChallengeResult) => {
-    const challenge = challengePool.length > 0 ? challengePool[(pendingChallenge ?? 0) % challengePool.length] : null;
+    const challenge = activeChallenge;
     const entry: LanguageLog = {
       challengeId: challenge?.id ?? 'unknown',
       correct: result.correct,
@@ -151,10 +202,11 @@ export function KulturKampfPage() {
     setLog(nextLog);
     setHintsUsed(nextHints);
     setPendingChallenge(null);
-    // A correct answer buys a real tactical advantage: the tiger must skip.
-    const earnedBonus = result.correct;
-    if (earnedBonus) setBonusPending(true);
-    advanceTiger(board, earnedBonus, nextLog, nextHints, turnsPlayed);
+    // Remember what was just asked so the next round prefers something else.
+    setRecentChallenges((history) => remember(history, challenge, 3));
+    // A correct answer buys a real tactical advantage: the tiger skips its
+    // move. The effect above performs both the skip and the turn hand-over.
+    setSkipTiger(result.correct);
   };
 
   /* --------------------------------------------------------------- saving */
@@ -169,11 +221,6 @@ export function KulturKampfPage() {
   }, [phase, saved, log]);
 
   /* --------------------------------------------------------------- helpers */
-
-  const activeChallenge =
-    pendingChallenge !== null && challengePool.length > 0
-      ? challengePool[pendingChallenge % challengePool.length]
-      : null;
 
   const legalTargets = useMemo(() => {
     if (selected === null) return new Set<number>();
@@ -324,9 +371,11 @@ export function KulturKampfPage() {
               <p className="font-semibold">
                 {board.winner
                   ? pick({ de: 'Partie beendet', en: 'Match finished' })
-                  : board.turn === 'goat'
-                    ? pick({ de: 'Du bist am Zug (Ziegen)', en: 'Your turn (goats)' })
-                    : pick({ de: 'Der Tiger überlegt …', en: 'The tiger is thinking …' })}
+                  : pendingChallenge !== null
+                    ? pick({ de: 'Sprachzug: Deutsch-Aufgabe', en: 'Language move: German task' })
+                    : board.turn === 'goat'
+                      ? pick({ de: 'Du bist am Zug (Ziegen)', en: 'Your turn (goats)' })
+                      : pick({ de: 'Der Tiger überlegt …', en: 'The tiger is thinking …' })}
               </p>
               <div className="flex flex-wrap gap-3 text-sm text-ink-soft">
                 <span>

@@ -57,8 +57,8 @@ export function EscapeDeutschlandPage() {
         <h1 className="mt-2 text-4xl font-semibold">Escape Deutschland</h1>
         <p className="mt-3 max-w-2xl leading-relaxed text-ink-soft">
           {pick({
-            de: 'Fünf Etappen von Frankfurt bis zum Weihnachtsmarkt in Freiburg. In jeder Etappe entscheidet dein Deutsch, was als Nächstes passiert.',
-            en: 'Five stages from Frankfurt to the Christmas market in Freiburg. In each stage your German decides what happens next.',
+            de: 'Acht Etappen von der Ankunft in Frankfurt bis zum Weihnachtsmarkt in Freiburg. In jeder Etappe entscheidet dein Deutsch, was als Nächstes passiert.',
+            en: 'Eight stages from your arrival in Frankfurt to the Christmas market in Freiburg. In each stage your German decides what happens next.',
           })}
         </p>
       </header>

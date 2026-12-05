@@ -332,8 +332,10 @@ describe('Der Kulturdetektiv', () => {
 /* ------------------------------------------------- Escape Deutschland */
 
 describe('Escape Deutschland', () => {
-  it('ships five complete levels with the required parts', () => {
-    expect(escapeLevels).toHaveLength(5);
+  it('ships eight complete levels with the required parts', () => {
+    expect(escapeLevels).toHaveLength(8);
+    // The journey is numbered in order, so the stage labels match the array.
+    expect(escapeLevels.map((level) => level.index)).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
     for (const level of escapeLevels) {
       expect(level.tasks.length).toBeGreaterThanOrEqual(4);
       expect(level.words.length).toBeGreaterThanOrEqual(5);

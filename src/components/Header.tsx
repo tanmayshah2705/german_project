@@ -28,6 +28,7 @@ const MORE_NAV: NavItem[] = [
   { to: '/expressions', labelKey: 'nav.expressions' },
   { to: '/myths', labelKey: 'nav.myths' },
   { to: '/scenarios', labelKey: 'nav.scenarios' },
+  { to: '/review', labelKey: 'nav.review' },
   { to: '/achievements', labelKey: 'nav.achievements' },
   { to: '/challenge', labelKey: 'nav.finalChallenge' },
 ];

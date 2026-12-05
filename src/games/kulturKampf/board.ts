@@ -267,6 +267,26 @@ export function applyMove(board: BoardState, move: Move): BoardState {
   return resolveWinner(next);
 }
 
+/**
+ * Passes the move to the other side without moving a piece.
+ *
+ * This is the one sanctioned way to skip a side's turn — Kultur-Kampf uses it
+ * for the Sprachzug, where a correct German answer costs the tiger its move.
+ * The pass still counts as a ply, so the draw guard keeps working, and win
+ * conditions are resolved exactly as after a normal move: the side that must
+ * move next and cannot loses.
+ */
+export function passTurn(board: BoardState): BoardState {
+  if (board.winner) return board;
+  const next: BoardState = {
+    ...board,
+    turn: board.turn === 'tiger' ? 'goat' : 'tiger',
+    plies: board.plies + 1,
+    winner: null,
+  };
+  return resolveWinner(next);
+}
+
 /** Number of goats still on the board. */
 export function goatsOnBoard(board: BoardState): number {
   return board.points.filter((piece) => piece === 'goat').length;
@@ -284,8 +304,14 @@ export function tigersOnBoard(board: BoardState): number {
  * The AI is deliberately simple and readable: it always captures when it can,
  * otherwise it prefers positions where a capture becomes possible and moves
  * closer to the nearest goat. It never plays a move that is illegal.
+ *
+ * It returns `null` whenever it is not the tiger's turn or the game is over —
+ * the AI must never manufacture a move for the other side (it used to return a
+ * goat placement when called out of turn, which the rules engine would then
+ * have happily applied for the goats).
  */
 export function chooseTigerMove(board: BoardState): Move | null {
+  if (board.winner || board.turn !== 'tiger') return null;
   const moves = legalMoves(board);
   if (moves.length === 0) return null;
 
@@ -331,8 +357,10 @@ export function chooseTigerMove(board: BoardState): Move | null {
  *
  * It looks one ply ahead: prefer a placement that does not sit next to a tiger
  * on a line, and prefer points that reduce the tigers' capture options.
+ * Returns `null` when it is not the goats' turn or the game is over.
  */
 export function suggestGoatMove(board: BoardState): Move | null {
+  if (board.winner || board.turn !== 'goat') return null;
   const moves = legalMoves(board);
   if (moves.length === 0) return null;
 

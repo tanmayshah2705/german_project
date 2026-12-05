@@ -19,6 +19,12 @@ interface ChallengeCardProps {
   progressLabel?: string;
   /** Called once when the learner presses Continue ("Weiter"). */
   onResolved?: (result: ChallengeResult) => void;
+  /**
+   * Called on every check with the immediate outcome, so a page can record a
+   * wrong first attempt (review selection depends on those records). Optional:
+   * callers that only care about completion simply leave it out.
+   */
+  onAttempt?: (correct: boolean) => void;
   continueLabel?: string;
 }
 
@@ -64,6 +70,7 @@ export function ChallengeCard({
   challenge,
   progressLabel,
   onResolved,
+  onAttempt,
   continueLabel,
 }: ChallengeCardProps) {
   const { t } = useLanguage();
@@ -95,7 +102,9 @@ export function ChallengeCard({
 
   const check = () => {
     setChecked(true);
-    if (given === null || !checkChallenge(challenge, given)) setWrongOnce(true);
+    const ok = given !== null && checkChallenge(challenge, given);
+    if (!ok) setWrongOnce(true);
+    onAttempt?.(ok);
   };
 
   const retry = () => {

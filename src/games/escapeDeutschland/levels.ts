@@ -1,7 +1,7 @@
 import type { GermanChallenge, Localized } from '../../types';
 
 /**
- * Escape Deutschland — five levels of a single journey.
+ * Escape Deutschland — eight stages of a single journey.
  *
  * The learner is visiting Germany for the first time and has to reach a final
  * destination. Each level has its own word list, its own objectives and tasks
@@ -46,8 +46,118 @@ export interface EscapeLevel {
 export const escapeLevels: EscapeLevel[] = [
   /* ------------------------------------------------------------------ 1 */
   {
-    id: 'escape-bahnhof',
+    id: 'escape-willkommen',
     index: 1,
+    titleGerman: 'Willkommen!',
+    titleEnglish: 'Welcome!',
+    locationGerman: 'Begrüßungsabend der Austauschgruppe, Frankfurt',
+    storyGerman:
+      'Du bist zum Austausch nach Deutschland gekommen. Am ersten Abend wartet ein Begrüßungsabend auf dich: du triffst andere Studierende und musst dich kurz vorstellen.',
+    storyEnglish:
+      'You have come to Germany for an exchange. On the first evening there is a welcome event: you meet other students and have to introduce yourself briefly.',
+    objectives: [
+      { de: 'Begrüßungen verstehen und benutzen', en: 'Understand and use greetings' },
+      { de: 'Sich vorstellen: „Ich heiße …“', en: 'Introduce yourself: “Ich heiße …”' },
+      { de: 'Du und Sie unterscheiden', en: 'Tell du and Sie apart' },
+      { de: 'Ein kurzes Gespräch führen', en: 'Hold a short conversation' },
+    ],
+    words: [
+      { german: 'Guten Tag', english: 'good day / hello', note: 'Morgens: „Guten Morgen“, abends: „Guten Abend“.' },
+      { german: 'Auf Wiedersehen', english: 'goodbye', note: 'Neutral-höflich, im Gegensatz zu „Tschüss“.' },
+      { german: 'Ich heiße …', english: 'my name is …' },
+      { german: 'Wie heißt du?', english: 'what’s your name? (informal)' },
+      { german: 'Ich komme aus Indien.', english: 'I come from India.' },
+      { german: 'Freut mich.', english: 'Nice to meet you.' },
+    ],
+    vocabularyIds: ['vocab-etiquette-01', 'vocab-etiquette-02'],
+    tasks: [
+      {
+        id: 'willkommen-t1',
+        situation: 'Am Eingang sagt dir eine Mitarbeiterin: „Guten Tag! Wie heißen Sie?“',
+        situationEnglish: 'At the entrance a staff member says: “Good day! What is your name?”',
+        challenge: {
+          id: 'willkommen-c1',
+          skill: 'communication',
+          difficulty: 'A1',
+          prompt: 'Wie antwortest du höflich?',
+          promptEnglish: 'How do you answer politely?',
+          options: ['Ich heiße Rahul.', 'Tschüss!', 'Ich hätte gern einen Kaffee.'],
+          correctAnswer: 0,
+          explanation:
+            '„Wie heißen Sie?“ ist die höfliche Anrede für eine unbekannte Person, die Antwort lautet „Ich heiße …“. „Tschüss“ ist Abschied und eine Bestellung hat hier nichts zu suchen.',
+          hint: 'Die Frage enthält das Verb „heißen“.',
+          vocabularyIds: ['vocab-etiquette-02'],
+        },
+        consequence: 'Die Mitarbeiterin zeigt dir den Weg in den Saal.',
+      },
+      {
+        id: 'willkommen-t2',
+        situation: 'Ein Student kommt auf dich zu: „Hi, ich bin Anna. Wie heißt du?“',
+        situationEnglish: 'A student comes up to you: “Hi, I’m Anna. What’s your name?”',
+        challenge: {
+          id: 'willkommen-c2',
+          skill: 'communication',
+          difficulty: 'A1',
+          prompt: 'Welche Antwort passt zu „du“?',
+          promptEnglish: 'Which reply fits an informal “du”?',
+          options: ['Ich heiße Rahul, freut mich!', 'Guten Abend, Frau Anna!', 'Auf Wiedersehen!'],
+          correctAnswer: 0,
+          explanation:
+            'Anna benutzt „Hi“ und „du“ — das ist die informelle Form unter Studierenden. „Guten Abend, Frau Anna“ wäre die höfliche Sie-Form, „Auf Wiedersehen“ wäre Abschied statt Antwort.',
+          hint: 'Sie fragt mit „Wie heißt du?“ — antworte in derselben Form.',
+          vocabularyIds: ['vocab-etiquette-01'],
+        },
+        consequence: 'Ihr redet zehn Minuten, bevor Anna weiter zu den anderen geht.',
+      },
+      {
+        id: 'willkommen-t3',
+        situation: 'Anna fragt: „Woher kommst du?“',
+        situationEnglish: 'Anna asks: “Where do you come from?”',
+        challenge: {
+          id: 'willkommen-c3',
+          skill: 'sentence',
+          difficulty: 'A1',
+          prompt: 'Bilde den Satz.',
+          promptEnglish: 'Build the sentence: “I come from India.”',
+          tokens: ['Ich', 'komme', 'aus', 'Indien'],
+          correctAnswer: 'Ich komme aus Indien',
+          explanation:
+            'Nach „kommen“ steht „aus“ + Land: ich komme aus Indien. Das Verb steht an zweiter Stelle, und jedes Nomen wird auf Deutsch großgeschrieben.',
+          hint: 'Das Verb „komme“ kommt direkt hinter das Subjekt.',
+          vocabularyIds: [],
+        },
+        consequence: 'Anna erzählt dir von ihrer Familie in Hyderabad.',
+      },
+      {
+        id: 'willkommen-t4',
+        situation: 'Am Ende des Abends sagt Anna: „Tschüss, bis morgen!“',
+        situationEnglish: 'At the end of the evening Anna says: “Bye, see you tomorrow!”',
+        challenge: {
+          id: 'willkommen-c4',
+          skill: 'vocabulary',
+          difficulty: 'A1',
+          prompt: 'Wie verabschiedest du dich höflich?',
+          promptEnglish: 'How do you say goodbye politely?',
+          options: ['Auf Wiedersehen!', 'Wie heißen Sie?', 'Ich hätte gern einen Tee.'],
+          correctAnswer: 0,
+          explanation:
+            '„Auf Wiedersehen“ ist die neutral-höfliche Verabschiedung. Die anderen beiden Sätze sind eine Frage nach dem Namen bzw. eine Bestellung — beides passt nicht zum Abschied.',
+          hint: 'Du willst Abschied nehmen.',
+          vocabularyIds: ['vocab-etiquette-03'],
+        },
+        consequence: 'Du kennst Leute vom ersten Abend — und weißt, wie man sich verabschiedet.',
+      },
+    ],
+    summary: {
+      de: 'Du hast dich vorgestellt, in der richtigen Du- oder Sie-Form geantwortet, über dich erzählt und dich verabschiedet. Genau diese vier Handgriffe brauchst du am ersten Tag in jedem Gespräch.',
+      en: 'You introduced yourself, answered in the right du/Sie form, said something about yourself and said goodbye. Those four moves are what you need on day one in any conversation.',
+    },
+    relatedLessonId: 'lesson-etiquette',
+  },
+  /* ------------------------------------------------------------------ 2 */
+  {
+    id: 'escape-bahnhof',
+    index: 2,
     titleGerman: 'Am Bahnhof',
     titleEnglish: 'At the railway station',
     locationGerman: 'Hauptbahnhof Frankfurt',
@@ -158,7 +268,7 @@ export const escapeLevels: EscapeLevel[] = [
   /* ------------------------------------------------------------------ 2 */
   {
     id: 'escape-baeckerei',
-    index: 2,
+    index: 3,
     titleGerman: 'In der Bäckerei',
     titleEnglish: 'At the bakery',
     locationGerman: 'Bäckerei in Freiburg',
@@ -272,7 +382,7 @@ export const escapeLevels: EscapeLevel[] = [
   /* ------------------------------------------------------------------ 3 */
   {
     id: 'escape-cafe',
-    index: 3,
+    index: 4,
     titleGerman: 'Im Café',
     titleEnglish: 'At the café',
     locationGerman: 'Café am Augustinerplatz',
@@ -391,7 +501,7 @@ export const escapeLevels: EscapeLevel[] = [
   /* ------------------------------------------------------------------ 4 */
   {
     id: 'escape-universitaet',
-    index: 4,
+    index: 5,
     titleGerman: 'An der Universität',
     titleEnglish: 'At the university',
     locationGerman: 'Universität Freiburg',
@@ -502,10 +612,248 @@ export const escapeLevels: EscapeLevel[] = [
     },
     relatedLessonId: 'lesson-education',
   },
-  /* ------------------------------------------------------------------ 5 */
+  /* ------------------------------------------------------------------ 6 */
+  {
+    id: 'escape-supermarkt',
+    index: 6,
+    titleGerman: 'Im Supermarkt',
+    titleEnglish: 'At the supermarket',
+    locationGerman: 'Supermarkt am Hauptbahnhof, Frankfurt',
+    storyGerman:
+      'Du wohnst seit einer Woche in Freiburg und willst selbst kochen. Im Supermarkt musst du Produkte finden, Preise lesen und an der Kasse richtig bezahlen.',
+    storyEnglish:
+      'You have been living in Freiburg for a week and want to cook for yourself. At the supermarket you have to find products, read prices and pay correctly at the till.',
+    objectives: [
+      { de: 'Produkte und Regale finden', en: 'Find products and shelves' },
+      { de: 'Preise und Angebote lesen', en: 'Read prices and special offers' },
+      { de: 'Einfach einkaufen gehen', en: 'Do a simple shop' },
+      { de: 'An der Kasse höflich antworten', en: 'Answer politely at the till' },
+    ],
+    words: [
+      { german: 'der Einkaufswagen', english: 'shopping trolley' },
+      { german: 'das Regal', english: 'shelf' },
+      { german: 'die Kasse', english: 'checkout / till' },
+      { german: 'das Angebot', english: 'special offer' },
+      { german: 'das Kilo', english: 'kilogram' },
+      { german: 'die Tragetasche', english: 'carrier bag' },
+    ],
+    vocabularyIds: ['vocab-food-02', 'vocab-everyday-04'],
+    tasks: [
+      {
+        id: 'supermarkt-t1',
+        situation:
+          'Lageplan am Eingang: „Milch und Butter im Kühlschrank links neben der Tiefkühltruhe. Brot im Regal 3.“',
+        situationEnglish:
+          'Layout plan at the entrance: milk and butter in the fridge left of the freezer; bread in aisle 3.',
+        challenge: {
+          id: 'supermarkt-c1',
+          skill: 'reading',
+          difficulty: 'A1',
+          prompt: 'Wo findest du die Butter?',
+          promptEnglish: 'Where do you find the butter?',
+          options: [
+            'im Kühlschrank links neben der Tiefkühltruhe',
+            'im Regal 3 beim Brot',
+            'an der Kasse',
+          ],
+          correctAnswer: 0,
+          explanation:
+            '„links neben“ beschreibt den Ort: links von der Tiefkühltruhe steht der Kühlschrank. Wer nur nach „Butter“ sucht und „links neben“ übersieht, geht ins falsche Regal.',
+          hint: 'Achte auf „links neben“.',
+          vocabularyIds: ['vocab-food-02'],
+        },
+        consequence: 'Du findest die Butter und legst sie in den Einkaufswagen.',
+      },
+      {
+        id: 'supermarkt-t2',
+        situation: 'Preisschild: „Butter, 400 g — 1,79 € · Diese Woche im Angebot: 1,29 €“',
+        situationEnglish: 'Price tag: butter, 400 g — €1.79 · This week on offer: €1.29',
+        challenge: {
+          id: 'supermarkt-c2',
+          skill: 'reading',
+          difficulty: 'A1',
+          prompt: 'Was kostet die Butter in dieser Woche?',
+          promptEnglish: 'How much does the butter cost this week?',
+          options: ['1,29 Euro', '1,79 Euro', '400 Euro'],
+          correctAnswer: 0,
+          explanation:
+            '„im Angebot“ heißt im Sonderangebot — jetzt gilt 1,29 €. Der andere Preis gilt für die anderen Wochen. In Deutschland schreibt man Preise mit Komma: 1,29 €.',
+          hint: 'Suche das Wort „Angebot“.',
+          vocabularyIds: [],
+        },
+        consequence: 'Du legst die Butter ins Angebot in den Wagen und sparst 50 Cent.',
+      },
+      {
+        id: 'supermarkt-t3',
+        situation: 'Am Regal steht: „Tomaten — 2,40 € das Kilo“. Du möchtest zwei Stück haben.',
+        situationEnglish: 'The shelf says: “Tomatoes — €2.40 per kilo”. You want two of them.',
+        challenge: {
+          id: 'supermarkt-c3',
+          skill: 'sentence',
+          difficulty: 'A1',
+          prompt: 'Bilde den Satz.',
+          promptEnglish: 'Build the sentence: “I would like two tomatoes, please.”',
+          tokens: ['Ich', 'möchte', 'zwei', 'Tomaten', 'bitte'],
+          correctAnswer: 'Ich möchte zwei Tomaten bitte',
+          explanation:
+            '„möchte“ steht an Position 2, das Subjekt davor. „bitte“ am Ende macht die Bitte höflich — ohne „bitte“ klingt die Aufforderung wie ein Befehl.',
+          hint: 'Das Verb „möchte“ kommt an zweite Stelle.',
+          vocabularyIds: ['vocab-food-07'],
+        },
+        consequence: 'Die Verkäuferin wiegt die Tomaten ab und du gehst zur Kasse.',
+      },
+      {
+        id: 'supermarkt-t4',
+        situation: 'An der Kasse fragt die Kassiererin: „Sonst noch etwas?“',
+        situationEnglish: 'At the till the cashier asks: “Anything else?”',
+        challenge: {
+          id: 'supermarkt-c4',
+          skill: 'communication',
+          difficulty: 'A1',
+          prompt: 'Du hast alles. Was antwortest du höflich?',
+          promptEnglish: 'You have everything. What do you answer politely?',
+          options: ['Nein, danke. Das ist alles.', 'Ich suche die Butter.', 'Guten Abend, Frau Müller!'],
+          correctAnswer: 0,
+          explanation:
+            '„Nein, danke. Das ist alles.“ ist die Standardantwort an der Kasse. „Ich suche …“ passt nicht, wenn man schon alles hat, und „Guten Abend“ wäre eine Begrüßung statt einer Antwort.',
+          hint: 'Du willst nur noch bezahlen.',
+          vocabularyIds: ['vocab-everyday-04'],
+        },
+        consequence: 'Du bezahlst, bedankst dich und gehst mit deinen Einkäufen.',
+      },
+    ],
+    summary: {
+      de: 'Du hast Produkte über den Lageplan gefunden, ein Angebot gelesen, höflich bestellt und an der Kasse bezahlt. Die vier Schritte wiederholen sich bei jedem Einkauf.',
+      en: 'You found products using the layout plan, read an offer, ordered politely and paid at the till. The same four steps repeat on every shopping trip.',
+    },
+    relatedLessonId: 'lesson-food',
+  },
+  /* ------------------------------------------------------------------ 7 */
+  {
+    id: 'escape-strasse',
+    index: 7,
+    titleGerman: 'Auf der Straße',
+    titleEnglish: 'Asking for directions',
+    locationGerman: 'Innenstadt Freiburg, Weg zur Stadthalle',
+    storyGerman:
+      'Du willst zur deutsch-indischen Kulturveranstaltung in der Stadthalle. Der Weg ist nicht ausgeschildert — du musst nach dem Weg fragen und die Auskunft verstehen.',
+    storyEnglish:
+      'You want to go to the German-Indian cultural event at the Stadthalle. The way is not signposted — you have to ask for directions and understand the answer.',
+    objectives: [
+      { de: 'Nach dem Weg fragen', en: 'Ask for directions' },
+      { de: 'links, rechts und geradeaus verstehen', en: 'Understand left, right and straight ahead' },
+      { de: 'Eine kurze Wegbeschreibung lesen', en: 'Read a short set of directions' },
+      { de: 'Höflich um Hilfe bitten', en: 'Ask for help politely' },
+    ],
+    words: [
+      { german: 'links', english: 'left' },
+      { german: 'rechts', english: 'right' },
+      { german: 'geradeaus', english: 'straight ahead' },
+      { german: 'die Straße', english: 'street' },
+      { german: 'die Kreuzung', english: 'crossroads' },
+      { german: 'der Weg', english: 'way / route' },
+    ],
+    vocabularyIds: ['vocab-everyday-02', 'vocab-everyday-06'],
+    tasks: [
+      {
+        id: 'strasse-t1',
+        situation: 'Ein Passant sagt: „Gehen Sie immer geradeaus bis zur Kreuzung, dann links.“',
+        situationEnglish: 'A passer-by says: “Go straight ahead to the junction, then left.”',
+        challenge: {
+          id: 'strasse-c1',
+          skill: 'directions',
+          difficulty: 'A1',
+          prompt: 'Was musst du tun?',
+          promptEnglish: 'What do you have to do?',
+          options: [
+            'Geradeaus gehen und an der Kreuzung links abbiegen',
+            'Sofort nach rechts abbiegen',
+            'An der Kreuzung stehen bleiben',
+          ],
+          correctAnswer: 0,
+          explanation:
+            '„geradeaus bis zur Kreuzung“ heißt: weiter in derselben Richtung. Erst an der Kreuzung kommt „links“. Wer das „links“ zu früh liest, biegt falsch ab.',
+          hint: 'Zwei Schritte: erst geradeaus, dann links.',
+          vocabularyIds: [],
+        },
+        consequence: 'Du gehst geradeaus und stehst an der richtigen Kreuzung.',
+      },
+      {
+        id: 'strasse-t2',
+        situation: 'Du willst zur Stadthalle und beginnst deine Frage.',
+        situationEnglish: 'You want to reach the Stadthalle and are starting your question.',
+        challenge: {
+          id: 'strasse-c2',
+          skill: 'sentence',
+          difficulty: 'A1',
+          prompt: 'Bilde die Frage nach dem Weg.',
+          promptEnglish: 'Build the question: “How do I get to the Stadthalle?”',
+          tokens: ['Wie', 'komme', 'ich', 'zur', 'Stadthalle'],
+          correctAnswer: 'Wie komme ich zur Stadthalle',
+          explanation:
+            'Fragen mit „Wie“ beginnen mit dem Fragewort, danach kommt das Verb: Wie komme ich …? „zur“ ist aus „zu der“ entstanden (die Stadthalle).',
+          hint: 'Das Verb „komme“ steht direkt hinter dem Fragewort.',
+          vocabularyIds: ['vocab-everyday-02'],
+        },
+        consequence: 'Die Passantin hört dir zu und beginnt ihre Wegbeschreibung.',
+      },
+      {
+        id: 'strasse-t3',
+        situation: 'Stadtplan: „Ausgang Nord → Bahnhofstraße → zweite Kreuzung links → Stadthalle rechts.“',
+        situationEnglish: 'City map: “North exit → Bahnhofstrasse → second junction left → Stadthalle on the right.”',
+        challenge: {
+          id: 'strasse-c3',
+          skill: 'directions',
+          difficulty: 'A2',
+          prompt: 'Wo ist die Stadthalle?',
+          promptEnglish: 'Where is the Stadthalle?',
+          options: [
+            'Nach der zweiten Kreuzung links, dann rechts',
+            'Direkt beim Ausgang Nord',
+            'Nach der ersten Kreuzung rechts',
+          ],
+          correctAnswer: 0,
+          explanation:
+            'Der Plan nennt die Reihenfolge: zweite Kreuzung links, dann rechts. Wer nur „Kreuzung links“ liest und die Zahl übersieht, nimmt die erste und ist zu früh.',
+          hint: 'Zähle die Kreuzungen — es steht „zweite“.',
+          vocabularyIds: [],
+        },
+        consequence: 'Du findest die Stadthalle — die Kulturveranstaltung kann beginnen.',
+      },
+      {
+        id: 'strasse-t4',
+        situation: 'Du spricht eine Passantin an und willst höflich um Hilfe bitten.',
+        situationEnglish: 'You approach a passer-by and want to ask for help politely.',
+        challenge: {
+          id: 'strasse-c4',
+          skill: 'communication',
+          difficulty: 'A1',
+          prompt: 'Wie beginnst du die Frage höflich?',
+          promptEnglish: 'How do you start the question politely?',
+          options: [
+            'Entschuldigung, können Sie mir helfen?',
+            'Hau los, ich bin spät dran!',
+            'Tschüss, bis später!',
+          ],
+          correctAnswer: 0,
+          explanation:
+            '„Entschuldigung“ leitet eine Bitte ein, „können Sie …?“ ist die höfliche Sie-Form für Fremde. Ohne diese Wörter wirkt die Frage plump — „Tschüss“ ist Abschied, keine Frage.',
+          hint: 'Beginne mit „Entschuldigung“.',
+          vocabularyIds: ['vocab-etiquette-09'],
+        },
+        consequence: 'Die Passantin beschreibt dir den Weg — und du kommst an.',
+      },
+    ],
+    summary: {
+      de: 'Du hast nach dem Weg gefragt, eine Richtung verstanden, einen Plan gelesen und höflich um Hilfe gebeten. Dieselben Sätze brauchst du in jeder deutschen Stadt.',
+      en: 'You asked for directions, understood a direction, read a map and asked for help politely. The same sentences work in any German city.',
+    },
+    relatedLessonId: 'lesson-everyday',
+  },
+  /* ------------------------------------------------------------------ 8 */
   {
     id: 'escape-weihnachtsmarkt',
-    index: 5,
+    index: 8,
     titleGerman: 'Auf dem Weihnachtsmarkt',
     titleEnglish: 'At the Christmas market',
     locationGerman: 'Weihnachtsmarkt, Münsterplatz',

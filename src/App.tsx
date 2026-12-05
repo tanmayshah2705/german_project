@@ -43,6 +43,7 @@ const MythRealityPage = lazyPage(() => import('./pages/MythRealityPage'), 'MythR
 const ExpressionsPage = lazyPage(() => import('./pages/ExpressionsPage'), 'ExpressionsPage');
 const ScenariosPage = lazyPage(() => import('./pages/ScenariosPage'), 'ScenariosPage');
 const AchievementsPage = lazyPage(() => import('./pages/AchievementsPage'), 'AchievementsPage');
+const ReviewPage = lazyPage(() => import('./pages/ReviewPage'), 'ReviewPage');
 const FinalChallengePage = lazyPage(() => import('./pages/FinalChallengePage'), 'FinalChallengePage');
 
 /** Scrolls to top on route change (except for in-page anchors). */
@@ -77,6 +78,7 @@ export function App() {
           <Route path="/activities" element={<ActivitiesPage />} />
           <Route path="/activities/:category" element={<ActivityPage />} />
           <Route path="/progress" element={<ProgressPage />} />
+          <Route path="/review" element={<ReviewPage />} />
           <Route path="/search" element={<SearchPage />} />
 
           {/* Phase 2: games, cultural exploration and language practice. */}

@@ -130,7 +130,7 @@ function buildIndex(): IndexedResult[] {
     'game',
     'escape-deutschland',
     'Escape Deutschland',
-    'Fünf Etappen: Durchsage am Bahnhof, Bäckerei, Café, Universität, Weihnachtsmarkt.',
+    'Acht Etappen: Willkommen, Bahnhof, Bäckerei, Café, Universität, Supermarkt, Wegbeschreibung, Weihnachtsmarkt.',
     '/games/escape-deutschland',
     8,
   );
@@ -160,6 +160,14 @@ function buildIndex(): IndexedResult[] {
     push('game', game.id, game.title.de, game.description.de, `/mini-games/${game.id}`, 5);
   }
   push('scenario', 'scenarios', 'Alltagssituationen', 'Kurze deutsche Gespräche mit Entscheidungen.', '/scenarios', 5);
+  push(
+    'lesson',
+    'wiederholungsreise',
+    'Wiederholungsreise',
+    'Wiederholung: Wörter, die du oft falsch hattest, kommen zuerst dran.',
+    '/review',
+    7,
+  );
 
   // Festivals.
   for (const festival of festivals) {
